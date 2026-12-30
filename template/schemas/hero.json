@@ -1,0 +1,152 @@
+{
+  "$schema": "./../__json/schema.json",
+  "name": "hero",
+  "isSingleton": false,
+  "schemaType": "Component",
+  "schema": {
+    "properties": {
+      "label": "Hero"
+    },
+    "isPublished": true,
+    "category": "Sections",
+    "fields": [
+      {
+        "name": "badge",
+        "properties": {
+          "label": "Badge",
+          "fieldType": "String",
+          "editor": "Input"
+        },
+        "partitioning": "invariant"
+      },
+      {
+        "name": "eyebrow",
+        "properties": {
+          "label": "Line above the title",
+          "fieldType": "String",
+          "editor": "Input"
+        },
+        "partitioning": "invariant"
+      },
+      {
+        "name": "title",
+        "properties": {
+          "label": "Title, first words",
+          "isRequired": true,
+          "fieldType": "String",
+          "editor": "Input"
+        },
+        "partitioning": "invariant"
+      },
+      {
+        "name": "highlight",
+        "properties": {
+          "label": "Highlighted word",
+          "fieldType": "String",
+          "editor": "Input"
+        },
+        "partitioning": "invariant"
+      },
+      {
+        "name": "titleEnd",
+        "properties": {
+          "label": "Title, next words",
+          "fieldType": "String",
+          "editor": "Input"
+        },
+        "partitioning": "invariant"
+      },
+      {
+        "name": "highlightEnd",
+        "properties": {
+          "label": "Highlighted last word",
+          "fieldType": "String",
+          "editor": "Input"
+        },
+        "partitioning": "invariant"
+      },
+      {
+        "name": "text",
+        "properties": {
+          "label": "Text",
+          "fieldType": "String",
+          "editor": "TextArea"
+        },
+        "partitioning": "invariant"
+      },
+      {
+        "name": "buttons",
+        "properties": {
+          "label": "Buttons",
+          "fieldType": "Array",
+          "calculatedDefaultValue": "EmptyArray"
+        },
+        "nested": [
+          {
+            "name": "label",
+            "properties": {
+              "label": "Label",
+              "isRequired": true,
+              "fieldType": "String",
+              "editor": "Input"
+            }
+          },
+          {
+            "name": "url",
+            "properties": {
+              "label": "Address",
+              "isRequired": true,
+              "fieldType": "String",
+              "editor": "Input"
+            }
+          },
+          {
+            "name": "style",
+            "properties": {
+              "label": "Style",
+              "fieldType": "String",
+              "editor": "Dropdown",
+              "allowedValues": [
+                "primary",
+                "secondary"
+              ]
+            }
+          }
+        ],
+        "partitioning": "invariant"
+      },
+      {
+        "name": "points",
+        "properties": {
+          "label": "Points",
+          "fieldType": "Tags",
+          "editor": "Tags"
+        },
+        "partitioning": "invariant"
+      },
+      {
+        "name": "image",
+        "properties": {
+          "label": "Screenshot",
+          "fieldType": "Assets",
+          "expectedType": "Image",
+          "mustBeImage": true,
+          "maxItems": 1,
+          "resolveFirst": true,
+          "resolveImage": true,
+          "previewMode": "ImageAndFileName"
+        },
+        "partitioning": "invariant"
+      },
+      {
+        "name": "imageAlt",
+        "properties": {
+          "label": "Description of the screenshot",
+          "fieldType": "String",
+          "editor": "Input"
+        },
+        "partitioning": "invariant"
+      }
+    ]
+  }
+}

@@ -1,0 +1,103 @@
+{
+  "$schema": "./../__json/schema.json",
+  "name": "comparisons",
+  "isSingleton": false,
+  "schemaType": "Default",
+  "schema": {
+    "properties": {
+      "label": "Comparisons"
+    },
+    "isPublished": true,
+    "fieldsInLists": [
+      "data.title",
+      "data.slug",
+      "status"
+    ],
+    "fieldsInReferences": [
+      "data.title"
+    ],
+    "fields": [
+      {
+        "name": "title",
+        "properties": {
+          "label": "Title",
+          "isRequired": true,
+          "fieldType": "String",
+          "editor": "Input"
+        },
+        "partitioning": "invariant"
+      },
+      {
+        "name": "slug",
+        "properties": {
+          "label": "Slug",
+          "isRequired": true,
+          "fieldType": "String",
+          "editor": "Slug",
+          "isUnique": true,
+          "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$",
+          "patternMessage": "Use lowercase letters, numbers and dashes only."
+        },
+        "partitioning": "invariant"
+      },
+      {
+        "name": "intro",
+        "properties": {
+          "label": "Line in the blue banner",
+          "isRequired": true,
+          "fieldType": "String",
+          "editor": "Input"
+        },
+        "partitioning": "invariant"
+      },
+      {
+        "name": "offers",
+        "properties": {
+          "label": "Prices",
+          "fieldType": "Array",
+          "calculatedDefaultValue": "EmptyArray"
+        },
+        "nested": [
+          {
+            "name": "name",
+            "properties": {
+              "label": "Name",
+              "isRequired": true,
+              "fieldType": "String",
+              "editor": "Input"
+            }
+          },
+          {
+            "name": "text",
+            "properties": {
+              "label": "Text",
+              "isRequired": true,
+              "fieldType": "String",
+              "editor": "RichText"
+            }
+          }
+        ],
+        "partitioning": "invariant"
+      },
+      {
+        "name": "priceNote",
+        "properties": {
+          "label": "Note below the prices",
+          "fieldType": "String",
+          "editor": "Input"
+        },
+        "partitioning": "invariant"
+      },
+      {
+        "name": "body",
+        "properties": {
+          "label": "Text and tables",
+          "isRequired": true,
+          "fieldType": "String",
+          "editor": "RichText"
+        },
+        "partitioning": "invariant"
+      }
+    ]
+  }
+}

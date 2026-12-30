@@ -1,0 +1,501 @@
+{
+  "$schema": "./../../__json/contents.json",
+  "contents": [
+    {
+      "id": "6bd55551-3de1-8fe5-a86f-1bd54fe43aa0",
+      "schema": "posts",
+      "status": "Published",
+      "data": {
+        "title": {
+          "iv": "New Starters: One Website in Ten Tech Stacks"
+        },
+        "slug": {
+          "iv": "website-starters-for-ten-tech-stacks"
+        },
+        "summary": {
+          "iv": "There are new starters for Squidex: complete websites with example content that you can run in a few minutes and turn into your own project. The hotel website and the profile page are each available for ten tech stacks, from Next.js and Angular to Go, Java, PHP and Python."
+        },
+        "published": {
+          "iv": "2026-12-27T00:00:00Z"
+        },
+        "readTime": {
+          "iv": "12 min read"
+        },
+        "parts": {
+          "iv": [
+            {
+              "text": "<p>A headless CMS leaves the frontend to you. That is the point of it, but it also means that you start with an empty project and many questions. How do you load a page that consists of components? Where does the client secret go? How do editors see their drafts?</p><p>Our old samples answered some of these questions, but most of them were small and out of date. We replaced them with four starters that you can use as the beginning of a real project:</p><table><thead><tr><th>Starter</th><th>What it is</th><th>Good for</th></tr></thead><tbody><tr><td><a href=\"https://github.com/Squidex/squidex-samples/tree/master/starters/hotel\">Hotel</a></td><td>A complete website with a journal in two languages</td><td>Seeing how everything works together</td></tr><tr><td><a href=\"https://github.com/Squidex/squidex-samples/tree/master/starters/profile\">Profile</a></td><td>A personal profile on a single page</td><td>Learning the basics</td></tr><tr><td><a href=\"https://github.com/Squidex/squidex-samples/tree/master/starters/compose\">Compose</a></td><td>Landing pages that editors build with drag and drop</td><td>Marketing pages with a free layout</td></tr><tr><td><a href=\"https://github.com/Squidex/squidex-samples/tree/master/starters/editor\">Editor</a></td><td>A minimal custom editor for a field</td><td>Extending Squidex with your own inputs</td></tr></tbody></table><h2>Hotel: the complete website</h2>",
+              "image": [
+                "d85170d0-f69e-6929-fe31-dd7b1c1e18b8"
+              ],
+              "imageAlt": "The start page of the hotel starter with a large photo and three hotels"
+            },
+            {
+              "text": "<p>The <a href=\"https://github.com/Squidex/squidex-samples/tree/master/starters/hotel\">hotel starter</a> is the website of a small, fictional hotel group, in English and German. It covers what most content driven websites need, and each part answers a question that comes up in almost every project.</p><h3>Pages from components</h3><p>The start page is not a fixed template. It is a list of components: a hero, a text, a quote, a gallery, a list of hotels or the latest posts. Editors add them in any order, and the website renders the matching template for each one. If somebody adds a new type of component to the schema, the website ignores it until it knows how to show it.</p><p>In the API, a page is therefore just an ordered list. The field <code>schemaName</code> tells the website which template it has to use:</p><pre><code>{\n    \"title\": \"About us\",\n    \"sections\": [\n        { \"schemaName\": \"text\", \"text\": \"&lt;p&gt;We started with one house.&lt;/p&gt;\" },\n        { \"schemaName\": \"quote\", \"text\": \"I read a whole book.\", \"source\": \"A guest\" },\n        { \"schemaName\": \"latest-posts\", \"title\": \"From the journal\", \"count\": 3 }\n    ]\n}</code></pre><p>The journal posts use the same components for their body. You write the template for a quote once, and it works on every page and in every post.</p><h3>Lists with filters, search and paging</h3>",
+              "image": [
+                "d4515339-b34e-9aab-1d60-edfda814093c"
+              ],
+              "imageAlt": "The journal with categories, a search field and the latest posts"
+            },
+            {
+              "text": "<p>Hotels can be filtered by amenity and price. The journal has categories, a full text search and pages. All of these are normal queries to Squidex, so you can copy them and replace the names of the fields.</p><p>Two details are easy to miss when you build such a list yourself. The filters are part of the address, so visitors can share a filtered list and use the back button. And because everybody can change the address, the website only accepts values that it knows: an unknown category is ignored instead of being sent to the API.</p><h3>Hotels inside of texts</h3><p>Editors can insert a hotel into a text with the content button of the text editor. The website replaces the inserted link with a link to the hotel page. If the hotel is alone in a paragraph, it is shown as a card with a photo and the price. The card always shows the current data of the hotel, because it is a reference and not a copy.</p><p>Texts from an editor are HTML, and you should not trust HTML only because it comes from your own CMS. All versions clean it with a library of their platform before they show it. If a linked hotel is not published, only its name stays in the text, so visitors never see a broken link.</p><h3>A custom editor for photos</h3>",
+              "image": [
+                "72fa6a39-cec0-59bd-76d7-bbe5ba95c4fe"
+              ],
+              "imageAlt": "A photo of a pool with three numbered notes and their texts"
+            },
+            {
+              "text": "<p>Some content does not fit into a normal form field. For example, a photo with notes needs positions, and nobody wants to enter them as numbers. The starter contains a small custom editor, a single HTML file, where editors click on the photo to place a note.</p><p>The value is stored as JSON, with the position of each note in percent, so that it fits every screen size:</p><pre><code>{\n    \"image\": \"ASSET_ID\",\n    \"notes\": [\n        { \"x\": 72, \"y\": 40, \"title\": \"The timber screen\", \"text\": \"It keeps the wind out.\" }\n    ]\n}</code></pre><p>A note can also point to a hotel. The editor opens the dialog of Squidex to select it, so you do not have to build your own search.</p><h3>A form that creates content</h3><p>The booking form does not only read from Squidex, it also writes to it. Each request becomes a draft that the team of the hotel finds in the content list. The API client of the website can create these requests, but it cannot read them.</p><p>The form also shows the less exciting parts of the work: it validates the dates, the email address and the number of guests, keeps the values when something is wrong, and contains a hidden field that only bots fill in. In the versions for ASP.NET Core, Go, Java, PHP and Python, all of this also works without JavaScript.</p><h3>Previews and caching</h3><p>The versions with a server have some more features:</p><ul><li>Editors see their drafts on the real website, with links to edit each part. The page is updated when somebody saves a change.</li><li>Pages are cached for up to 60 seconds. A webhook can remove them from the cache earlier, after a content item has changed.</li><li>There is an RSS feed, a sitemap and correct status codes for pages that do not exist.</li></ul><p>The preview is a good example of how the parts work together. When an editor clicks the preview button in Squidex, the website checks a secret and sets a cookie. From then on, it asks the API for drafts and skips the cache. The server also listens to changes with a GraphQL subscription and tells the browser to load the page again. The access token never leaves the server.</p><h2>Profile: the simple one</h2>",
+              "image": [
+                "720f5d2f-1edb-a273-649c-008dab13bf61"
+              ],
+              "imageAlt": "The profile starter with a photo, projects and links"
+            },
+            {
+              "text": "<p>The <a href=\"https://github.com/Squidex/squidex-samples/tree/master/starters/profile\">profile starter</a> is a personal page with projects, experience, skills, education and publications. It has only one page and a few queries, but it still looks like a finished website, with a slider, timelines and animations that only use CSS.</p><p>Start here if you are new to Squidex. You can read the complete code in a short time, and afterwards you know how to query content, how to sort it and how to load images in the right size.</p><h2>Compose: pages with drag and drop</h2>",
+              "image": [
+                "d3bee064-8a2a-da9b-432c-68a593d3f45e"
+              ],
+              "imageAlt": "The page builder with a list of blocks, the page and the settings of a hotel"
+            },
+            {
+              "text": "<p>Components in a list are enough for many websites, but sometimes the marketing team wants more freedom. The <a href=\"https://github.com/Squidex/squidex-samples/tree/master/starters/compose\">compose starter</a> adds a page builder to Squidex, based on the open source editor <a href=\"https://puckeditor.com\">Puck</a>. Editors drag blocks into the page, arrange them in columns and see the result immediately.</p><p>The interesting part is that the page builder and the website use the same React components. What editors see is what visitors get. Hotels and photos are selected with the dialogs of Squidex, and a script stores them as references. Therefore Squidex knows which content a page uses, and the website loads the page and all its hotels with one query.</p><p>This starter is only available for React, because Puck is made for React.</p><h2>Editor: your own input fields</h2>",
+              "image": [
+                "3fe907f1-0307-beee-4962-10cbf0ce7372"
+              ],
+              "imageAlt": "A custom editor inside of the content form with a character counter"
+            },
+            {
+              "text": "<p>The <a href=\"https://github.com/Squidex/squidex-samples/tree/master/starters/editor\">editor starter</a> is the smallest one: a text field that counts characters. It shows how a custom editor receives its value, how it reports changes, and how it handles validation, disabled fields and the dark theme. Replace the input with a map, a color picker or whatever your editors need. It is available for Angular, React and Vue.</p><p>You do not need to build anything to try it. Start the editor on your computer, enter its local address as editor URL in the settings of a string field, and open a content item. Squidex shows your editor inside of the form, and each change in your code is visible after a moment.</p><h2>The same website in ten tech stacks</h2><p>You can choose between ten versions of the hotel and the profile:</p><table><thead><tr><th>Tech stack</th><th>Language</th><th>Requests to Squidex</th></tr></thead><tbody><tr><td>Next.js</td><td>TypeScript</td><td>On the server</td></tr><tr><td>ASP.NET Core MVC</td><td>C#</td><td>On the server</td></tr><tr><td>ASP.NET Core Razor Pages</td><td>C#</td><td>On the server</td></tr><tr><td>Standard library</td><td>Go</td><td>On the server</td></tr><tr><td>Spring Boot</td><td>Java</td><td>On the server</td></tr><tr><td>Laravel</td><td>PHP</td><td>On the server</td></tr><tr><td>Django</td><td>Python</td><td>On the server</td></tr><tr><td>React</td><td>TypeScript</td><td>In the browser</td></tr><tr><td>Angular</td><td>TypeScript</td><td>In the browser</td></tr><tr><td>Vue</td><td>TypeScript</td><td>In the browser</td></tr></tbody></table><p>All versions have the same content, the same look and the same specification, and one suite of browser tests checks all of them. This makes them easy to compare: if you know the Next.js version, you will find the same queries in the Django version.</p><p>We did not translate the code word by word. Each version uses what is common on its platform: the App Router in Next.js, Razor in ASP.NET Core, Thymeleaf in Java, Blade in Laravel, the template engine of Django and the standard library in Go. The code should look familiar to somebody who works with this stack every day.</p><p>Building the same website again and again was also a good test for our own idea of headless content. These parts stayed the same in all versions:</p><ul><li><strong>The content model.</strong> We did not change a schema for a certain framework.</li><li><strong>The queries.</strong> They are JSON or GraphQL and can be copied from one language to another.</li><li><strong>The images.</strong> Squidex resizes them, so every version only creates the right addresses.</li><li><strong>The design.</strong> All versions use Tailwind CSS and daisyUI with the same classes.</li><li><strong>The tests.</strong> They open the website in a browser and do not know how it was built.</li></ul><p>Other parts had to be solved in every stack: cleaning HTML, formatting dates and prices in two languages, validating forms and caching. None of them is difficult, but this is where the work is when you move to another framework.</p><p>It also shows that the programming language is not the most important decision. What matters more is <strong>whether your website has a server</strong>. With a server, the client secret stays private and features such as the draft preview are possible. Without a server, everybody can use the API client of your website. The starters therefore use an anonymous client with minimal permissions for React, Angular and Vue. Such a client can also read drafts, so do not store anything confidential in these schemas.</p><p>The template contains a client for each case, so you can compare them:</p><table><thead><tr><th>Client</th><th>Used by</th><th>Secret</th><th>Can do</th></tr></thead><tbody><tr><td><code>website</code></td><td>Versions with a server</td><td>Yes, stays on the server</td><td>Read the content, create booking requests</td></tr><tr><td><code>browser</code></td><td>React, Angular and Vue</td><td>No, anonymous access</td><td>The same</td></tr></tbody></table><p>If you use a version with a server, turn off the anonymous access of the client <code>browser</code>. It is always a good idea to give a client only the permissions that it needs, and not to use the default client of your App for a public website.</p><h2>REST and GraphQL side by side</h2><p>The hotel starter uses both APIs. Lists and filters use REST, because these queries are short. Pages and posts use GraphQL, because one request returns a page together with everything it references. This is a shortened version of the query for a page:</p><pre><code>query PageBySlug($filter: String!) {\n    items: queryPagesContents(filter: $filter, top: 1) {\n        flatData {\n            title\n            sections {\n                __typename\n                ... on HotelListComponent {\n                    title\n                    hotels {\n                        flatData { name slug place priceFrom }\n                    }\n                }\n            }\n        }\n    }\n}</code></pre><p>The website then shows the matching component for each <code>__typename</code>.</p><p>All versions with a server use one of our <a href=\"https://docs.squidex.io/02-documentation/software-development-kits\">SDKs</a>, which are available for .NET, TypeScript, PHP, Java, Python and Go. They request and renew the access token for you. This is how you load all hotels with a pool in Python:</p><pre><code>hotels = client.contents.get_contents_post(\n    \"hotels\",\n    QueryDto(q={\n        \"filter\": {\"path\": \"data.amenities.iv\", \"op\": \"eq\", \"value\": \"pool\"},\n        \"sort\": [{\"path\": \"data.name.iv\", \"order\": \"ascending\"}],\n    }),\n    flatten=True,\n    languages=\"de\",\n)\n\nfor hotel in hotels.items:\n    print(hotel.data[\"name\"], hotel.data[\"summary\"])</code></pre><p>And this is the same query in PHP:</p><pre><code>$hotels = $client-&gt;contents()-&gt;getContentsPost(\n    'hotels',\n    new QueryDto(['q' =&gt; [\n        'filter' =&gt; ['path' =&gt; 'data.amenities.iv', 'op' =&gt; 'eq', 'value' =&gt; 'pool'],\n        'sort' =&gt; [['path' =&gt; 'data.name.iv', 'order' =&gt; 'ascending']],\n    ]]),\n    flatten: true,\n    languages: 'de',\n);</code></pre><p>The option <code>flatten</code> makes the result easier to use. You get <code>\"name\": \"Stillwater\"</code> instead of an object with one value per language.</p><h2>Try it</h2><ol><li>Create a new App in Squidex and choose the template <strong>Hotel Website</strong> or <strong>Profile</strong>. It contains the schemas, the example content and the API clients.</li><li>Download the <a href=\"https://github.com/Squidex/squidex-samples\">code</a> with <code>git clone --depth 1 https://github.com/Squidex/squidex-samples.git</code>.</li><li>Go to the folder of your framework, for example <code>starters/hotel/nextjs</code>, enter the name of your App and the values of the client, and start the website.</li></ol><p>The template <code>sample-compose</code> for the compose starter is imported with the command line tool. The <a href=\"https://github.com/Squidex/squidex-samples/tree/master/starters/compose/react\">README</a> shows the command.</p><h2>Make it your own</h2><p>The starters are meant to be changed. We suggest this order:</p><ol><li><strong>Start with the content.</strong> Rename the schemas or create your own, and enter two or three real items. You will notice early if a field is missing.</li><li><strong>Adjust the queries.</strong> They are in one or two files in each version, separate from the templates.</li><li><strong>Change the design.</strong> In the hotel starter, the colors for the light and the dark theme are at the top of the stylesheet. Often this is enough to give the website another character.</li><li><strong>Remove what you do not need.</strong> If you have only one language or no form, delete these parts. Less code is easier to maintain.</li><li><strong>Prepare it for production.</strong> Choose your own secrets, change the preview addresses in the schemas and enable the rule that updates the cache. The README of each version has a list for this step.</li></ol><p>The guide <a href=\"https://docs.squidex.io/01-getting-started/quick-start-guides/run-a-starter\">Run a Starter</a> describes each step for all frameworks. If yours is missing, the <a href=\"https://github.com/Squidex/squidex-samples/tree/master/starters/hotel#specification\">specification of the hotel starter</a> describes all pages and queries, so that you can build your own version.</p>"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "db21611f-5015-65d5-0a88-1ce34f1cb958",
+      "schema": "posts",
+      "status": "Published",
+      "data": {
+        "title": {
+          "iv": "Reference Fields and the Cost of Deeply Nested Content Graphs"
+        },
+        "slug": {
+          "iv": "reference-fields-and-the-cost-of-deeply-nested-content-graph"
+        },
+        "summary": {
+          "iv": "References keep content normalized, but every level of indirection costs something at read time and in the editing interface. This post walks through when to link between schemas, when to embed data inline, and how to recognize the point where a content graph has become too deep to query comfortably."
+        },
+        "published": {
+          "iv": "2026-12-01T00:00:00Z"
+        },
+        "readTime": {
+          "iv": "7 min read"
+        },
+        "parts": {
+          "iv": [
+            {
+              "text": "<p>Every content model eventually faces the same decision. You have an article, and the article has an author. Does the author live inside the article as a set of fields, or does the article point at a separate author entry?</p><p>The textbook answer is to normalize: one author record, referenced from many articles, edited in one place. That answer is correct often enough that it becomes a reflex. The problem is that it keeps being correct for the next decision, and the one after that, until you have an article that references an author who references an organization that references a location that references a country, and a single page render needs five round trips through the graph.</p><p>This post is about where that line sits and how to decide on purpose rather than by habit.</p><h2>What a reference actually costs</h2><p>A reference is a pointer. In a headless CMS the referenced item is a separate content entry with its own ID, its own status, its own versions and its own permissions. Nothing about it is free.</p><p>At read time, resolving a reference means the backing store has to fetch another document. One level is cheap. The cost becomes interesting when references fan out. An article with ten related products, each of which references a brand and three category entries, is not eleven lookups — it is forty-one, and the API has to assemble them before it can answer.</p><p>The second cost is less obvious: partial availability. A referenced entry can be unpublished, deleted or restricted while the referencing entry is live. Your frontend has to handle a reference that resolves to nothing. Embedded data cannot go missing on its own, because it has no independent life cycle.</p><p>The third cost is editorial. Every reference is a context switch. An editor working on a landing page who needs to fix a typo in a teaser has to figure out which other entry owns that text, open it, change it, and remember that the change lands everywhere else that teaser is used.</p><h2>When embedding is the better answer</h2><p>Embed when the data has no independent identity. A hero section with a headline, a subline and a background image is not a thing anyone will ever look up on its own, report on, or reuse across pages. Making it a separate entry buys you nothing and costs you a lookup and a context switch.</p><p>Most CMS products give you two embedding mechanisms. Arrays hold a repeating group of fields with a fixed shape. Components — called by various names across systems, in Squidex they are components and component lists — hold a structured block whose schema is defined once and can vary between entries, which is how page builders and flexible content sections are usually modelled.</p><p>The rule of thumb that holds up well in practice:</p><ul><li>Embed if the data is owned by exactly one parent and dies with it.</li><li>Reference if the data is looked up by its own name, reused across parents, or edited by a different person than the parent.</li></ul><p>Taxonomy, authors, products, locations and brands pass the second test. Layout blocks, bullet lists, call-out boxes and SEO overrides usually do not.</p><h2>How each model reads back</h2><p>The shape of your model shows up directly in the queries your frontend has to write.</p><p>Embedded data is already in the response. With GraphQL, a page with a component list is a single query with nested selection sets, and the server does not fetch anything extra:</p><pre><code>{\n  queryPageContents(filter: \"data/slug/iv eq 'pricing'\") {\n    id\n    data {\n      title { iv }\n      sections {\n        iv {\n          __typename\n        }\n      }\n    }\n  }\n}</code></pre><p>References in GraphQL are usually exposed as a resolvable field, so you can walk them in the same query. That reads well, which is exactly the trap: the query looks like one request, but the server still resolves every level. A three-level selection over a list of twenty items is a lot of work hidden behind tidy syntax.</p><p>REST with OData-style parameters makes the cost visible instead of hiding it. You filter, sort and page over one schema, and references come back as IDs:</p><pre><code>GET /api/content/my-app/articles?$filter=data/category/iv eq 'guides'&amp;$top=20</code></pre><p>You then decide whether to make a second call for the referenced entries, batch them, or cache them separately. That is more code, but it is honest code — you can see how many requests you are making, and you can cache authors for an hour while articles stay fresh for a minute.</p><p>The filtering asymmetry matters more than the request count. Filtering on an embedded field is a query against the entry you are already selecting. Filtering on a field that lives behind a reference generally is not supported in the same expression, because the condition applies to a different document. If you need \"all articles whose author works at a German organization\", a deep reference chain will not give you that in one query. You will have to resolve top-down, or denormalize.</p><h2>Denormalization as a deliberate choice</h2><p>Denormalization has a bad reputation because it is usually accidental. Done on purpose, with a written reason, it is a reasonable engineering decision.</p><p>The common pattern is to keep the reference as the source of truth and copy the one or two fields you need to filter or display into the referencing entry. An article keeps a reference to the author and also stores the author's display name. Listings render without resolving anything; the detail page resolves the reference for the full profile.</p><p>The price is a sync problem. When the author's name changes, the copies are stale. You need an answer for that before you ship: a webhook or background job that rewrites affected entries, a scheduled reconciliation, or an explicit decision that staleness is acceptable because the copied field rarely changes. Most systems that can emit events on content changes — Squidex among them — give you a hook to drive that update. The mechanism is not the hard part. Deciding who owns the consistency guarantee is.</p><p>Write the trade-off down in the schema description. The next person to read the model needs to know that the duplicated field is intentional.</p><h2>A depth budget</h2><p>Set a limit before you start modelling, and treat crossing it as a design review rather than a refactor you will do later.</p><p>Two levels of reference from any entry a frontend fetches directly is a workable budget for most content sets. Three is manageable if the third level is small and cacheable, like a country list. Four usually means something in the middle should have been embedded, or that two schemas should be one.</p><p>When you hit the limit, the usual fixes are: embed the intermediate level into its parent, flatten by referencing the leaf directly from the top, or introduce a purpose-built entry that pre-assembles what a given surface needs.</p><p>Also budget breadth. Depth multiplied by list length is what actually hurts. A reference field that holds up to fifty items will dominate your response time long before a three-level chain of single references does.</p><h2>Checking the model against the editor</h2><p>A model that queries beautifully and edits badly will be worked around. Before you commit to a schema set, walk through the three or four most frequent editorial tasks and count the entries that have to be opened for each one. Publishing a news article should not require touching five records.</p><p>The inverse failure is just as real. If editors are copying the same paragraph into thirty entries, you embedded something that wanted to be a reference, and you will find out when the legal text changes.</p><p>If you are designing a schema set now, sketch the read queries for your three busiest pages before you create a single field. The query shape tells you more about whether the model is right than the entity diagram does.</p><p>The Squidex documentation covers references, components and the query syntax for both the GraphQL and REST endpoints, which is the place to look once you have decided what the model should be.</p>"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "12a99ce6-3123-79ad-58af-eed467149b26",
+      "schema": "posts",
+      "status": "Published",
+      "data": {
+        "title": {
+          "iv": "Modelling Localized Content: Field Level vs Separate Content Items"
+        },
+        "slug": {
+          "iv": "modelling-localized-content-field-level-vs-separate-content"
+        },
+        "summary": {
+          "iv": "Two common ways to model multi-language content are localized fields inside a single item and one item per language joined by references. This post compares them on editorial workflow, fallback behaviour, API payload size and language filtering, and shows what each looks like in a JSON response so you can pick before the model is hard to change."
+        },
+        "published": {
+          "iv": "2026-11-01T00:00:00Z"
+        },
+        "externalUrl": {
+          "iv": "https://squidex.io/post/modelling-localized-content-field-level-vs-separate-content"
+        }
+      }
+    },
+    {
+      "id": "a4836c9e-e08f-5437-272d-b1086bd6c590",
+      "schema": "posts",
+      "status": "Published",
+      "data": {
+        "title": {
+          "iv": "Squidex Q3 2026: Dark Theme, Content Export, Schema Migration"
+        },
+        "slug": {
+          "iv": "squidex-update-2026-q3"
+        },
+        "summary": {
+          "iv": "Release 7.24.0 adds a dark theme across the whole UI, background jobs to export and migrate schema contents, console logging for scripts with a log viewer, and new limits for GraphQL and asset processing. Here is what changed and how to use it."
+        },
+        "published": {
+          "iv": "2026-10-02T00:00:00Z"
+        },
+        "externalUrl": {
+          "iv": "https://squidex.io/post/squidex-update-2026-q3"
+        }
+      }
+    },
+    {
+      "id": "b1b3dd4d-1eae-f81e-8e6f-e5e507547d8c",
+      "schema": "posts",
+      "status": "Published",
+      "data": {
+        "title": {
+          "iv": "Content Modelling for a Design System: Components over Page Types"
+        },
+        "slug": {
+          "iv": "content-modelling-for-a-design-system-components-over-page-t"
+        },
+        "summary": {
+          "iv": "Most marketing sites start with one schema per page template and end up with a dozen near-identical models that no one dares to change. Modelling reusable blocks that mirror your front end components instead turns a page into an ordered list, and this post shows what that JSON looks like, how a renderer consumes it, and what it costs the people who have to edit it."
+        },
+        "published": {
+          "iv": "2026-10-01T00:00:00Z"
+        },
+        "externalUrl": {
+          "iv": "https://squidex.io/post/content-modelling-for-a-design-system-components-over-page-t"
+        }
+      }
+    },
+    {
+      "id": "0598ab22-ae49-5c20-2858-43442bee66b8",
+      "schema": "posts",
+      "status": "Published",
+      "data": {
+        "title": {
+          "iv": "GraphQL or REST: Choosing per Use Case, Not per Project"
+        },
+        "slug": {
+          "iv": "graphql-or-rest-choosing-per-use-case-not-per-project"
+        },
+        "summary": {
+          "iv": "GraphQL and REST are usually treated as an either/or decision made once, at the start of a project. Comparing them on payload shaping, reference resolution, caching, tooling and error handling shows that the honest answer differs per request, and that mixing both in one application is a reasonable design rather than a failure of discipline."
+        },
+        "published": {
+          "iv": "2026-09-04T00:00:00Z"
+        },
+        "externalUrl": {
+          "iv": "https://squidex.io/post/graphql-or-rest-choosing-per-use-case-not-per-project"
+        }
+      }
+    },
+    {
+      "id": "21fafc85-ffa1-7f19-cddb-cc090dfb312e",
+      "schema": "posts",
+      "status": "Published",
+      "data": {
+        "title": {
+          "iv": "Q2 2026: Search fields, comment resolution, .NET 10 and SSRF protection"
+        },
+        "slug": {
+          "iv": "squidex-update-2026-q2"
+        },
+        "summary": {
+          "iv": "Squidex 7.22.0 and 7.23.0 brought a simpler way to make string fields searchable, resolvable comments with a dedicated view, HTTP requests from scripts, and an upgrade to .NET 10 and Angular 21. The follow-up release added SSRF protection for asset downloads and scripting HTTP clients."
+        },
+        "published": {
+          "iv": "2026-06-30T00:00:00Z"
+        },
+        "externalUrl": {
+          "iv": "https://squidex.io/post/squidex-update-2026-q2"
+        }
+      }
+    },
+    {
+      "id": "6b283a07-1885-9482-237c-0316688429f0",
+      "schema": "posts",
+      "status": "Published",
+      "data": {
+        "title": {
+          "iv": "Seamlessly Integrate Squidex into Your Tech Stack Without Reinventing the Wheel!"
+        },
+        "slug": {
+          "iv": "seamlessly-integrate-squidex-into-your-tech-stack-without-reinventing-the-wheel"
+        },
+        "summary": {
+          "iv": "Integrate Squidex seamlessly to your tech stack. With its headless architecture and robust API, it provides the freedom to define your schemas, choose your tools, and deliver content across multiple platforms."
+        },
+        "published": {
+          "iv": "2025-11-12T00:00:00Z"
+        },
+        "externalUrl": {
+          "iv": "https://squidex.io/post/seamlessly-integrate-squidex-into-your-tech-stack-without-reinventing-the-wheel"
+        }
+      }
+    },
+    {
+      "id": "ec56f689-5cbe-f8dc-83cf-c0425f48a917",
+      "schema": "posts",
+      "status": "Published",
+      "data": {
+        "title": {
+          "iv": "Squidex Q3 2025: AI schema generation, FerretDB and leaner queries"
+        },
+        "slug": {
+          "iv": "squidex-update-2025-q3"
+        },
+        "summary": {
+          "iv": "Version 7.21.0 shipped in Q3 2025 with AI-assisted schema generation, support for FerretDB as a database backend, an inline filter in the content list and the X-Fields header on all content endpoints. Here is what each of those changes means when you build or operate a Squidex installation."
+        },
+        "published": {
+          "iv": "2025-09-30T00:00:00Z"
+        },
+        "externalUrl": {
+          "iv": "https://squidex.io/post/squidex-update-2025-q3"
+        }
+      }
+    },
+    {
+      "id": "61e11d56-3bfd-bf0b-d593-e6e8c1221d49",
+      "schema": "posts",
+      "status": "Published",
+      "data": {
+        "title": {
+          "iv": "Q2 2025: Rules Become Flows"
+        },
+        "slug": {
+          "iv": "squidex-update-2025-q2"
+        },
+        "summary": {
+          "iv": "Squidex 7.19.0 replaces rule actions with a new flow system, adds a cron trigger, JSON response compression and persistent AI chat history. This is what changed in the second quarter of 2025, including the one migration detail you should check before you upgrade."
+        },
+        "published": {
+          "iv": "2025-06-30T00:00:00Z"
+        },
+        "externalUrl": {
+          "iv": "https://squidex.io/post/squidex-update-2025-q2"
+        }
+      }
+    },
+    {
+      "id": "44deb9a7-25ab-55ee-d741-4f6f41969a9d",
+      "schema": "posts",
+      "status": "Published",
+      "data": {
+        "title": {
+          "iv": "Squidex Q1 2025: SQL Storage, a Smaller Container, Search Fixes"
+        },
+        "slug": {
+          "iv": "squidex-update-2025-q1"
+        },
+        "summary": {
+          "iv": "Squidex 7.18 adds early support for MySQL, Postgres and SQL Server as storage backends, and slims down the official container by moving ImageMagick and Kafka behind build flags. This update walks through what changed in Q1 2025, what you need to do if you relied on the removed libraries, and which search and identity bugs were fixed."
+        },
+        "published": {
+          "iv": "2025-03-31T00:00:00Z"
+        },
+        "externalUrl": {
+          "iv": "https://squidex.io/post/squidex-update-2025-q1"
+        }
+      }
+    },
+    {
+      "id": "a7a4cbc5-8178-904b-f799-2c86dfa1a79a",
+      "schema": "posts",
+      "status": "Published",
+      "data": {
+        "title": {
+          "iv": "Q4 2024: Content Indexes, Scripting Extensions and OTLP Telemetry"
+        },
+        "slug": {
+          "iv": "squidex-update-2024-q4"
+        },
+        "summary": {
+          "iv": "Squidex 7.16.0 adds APIs and a UI to define indexes for content collections, extends scripting with content queries and non-JSON request bodies, and ships OpenTelemetry exporters for logs and metrics. Several editors in the UI were simplified and mentions in comments now have autocompletion."
+        },
+        "published": {
+          "iv": "2024-12-31T00:00:00Z"
+        },
+        "externalUrl": {
+          "iv": "https://squidex.io/post/squidex-update-2024-q4"
+        }
+      }
+    },
+    {
+      "id": "e1373579-c7c9-162a-d92c-73641a4fa2e0",
+      "schema": "posts",
+      "status": "Published",
+      "data": {
+        "title": {
+          "iv": "Squidex Q3 2024: AI content tools, ARM images and OIDC per team"
+        },
+        "slug": {
+          "iv": "squidex-update-2024-q3"
+        },
+        "summary": {
+          "iv": "Two releases shipped in Q3 2024: 7.14.0 and 7.15.0. They add article and image generation with OpenAI and Dall-E, ARM Docker images, custom OIDC servers for teams, new content update statements and control over field enrichment, plus an update of the management UI to Angular 18."
+        },
+        "published": {
+          "iv": "2024-09-30T00:00:00Z"
+        },
+        "externalUrl": {
+          "iv": "https://squidex.io/post/squidex-update-2024-q3"
+        }
+      }
+    },
+    {
+      "id": "8094aeb4-100a-bc4a-0a93-a360287fd4b9",
+      "schema": "posts",
+      "status": "Published",
+      "data": {
+        "title": {
+          "iv": "New Markdown and Richtext Editor"
+        },
+        "slug": {
+          "iv": "new-markdown-and-richtext-editor"
+        },
+        "summary": {
+          "iv": "New editor for markdown and rich text has been released. Sets the foundation for new collaborative features coming soon."
+        },
+        "published": {
+          "iv": "2024-07-09T00:00:00Z"
+        },
+        "externalUrl": {
+          "iv": "https://squidex.io/post/new-markdown-and-richtext-editor"
+        }
+      }
+    },
+    {
+      "id": "ed0e1203-261f-fed1-8b2a-b5418cfc7c90",
+      "schema": "posts",
+      "status": "Published",
+      "data": {
+        "title": {
+          "iv": "Squidex Q1 2024: a unified job system, comment replies and editor fixes"
+        },
+        "slug": {
+          "iv": "squidex-update-2024-q1"
+        },
+        "summary": {
+          "iv": "Two releases shipped in the first quarter of 2024, 7.12.0 and 7.13.0. The largest change is a new job system that puts rules and backups on shared background infrastructure, with notifications when a job finishes, alongside fixes to comments, the Rich Editor, full text search and the API."
+        },
+        "published": {
+          "iv": "2024-03-31T00:00:00Z"
+        },
+        "externalUrl": {
+          "iv": "https://squidex.io/post/squidex-update-2024-q1"
+        }
+      }
+    },
+    {
+      "id": "0a310a0f-2b71-ae2c-7007-c5cdd1a6dd18",
+      "schema": "posts",
+      "status": "Published",
+      "data": {
+        "title": {
+          "iv": "Squidex 7.1 Released: GraphQL Subscriptions and Translation Status"
+        },
+        "slug": {
+          "iv": "squidex-7-1-released-graphql-subscriptions-and-translation-status"
+        },
+        "summary": {
+          "iv": "I am happy to share a couple of new and improved features and give you some guideline how to leverage them."
+        },
+        "published": {
+          "iv": "2023-09-13T00:00:00Z"
+        },
+        "externalUrl": {
+          "iv": "https://squidex.io/post/squidex-7.1-released-graphql-subscriptions-and-translation-status"
+        }
+      }
+    },
+    {
+      "id": "de4b863c-78ad-37ea-ede7-22f8155f3a2e",
+      "schema": "posts",
+      "status": "Published",
+      "data": {
+        "title": {
+          "iv": "Unlocking the Power of Advanced Customization and Integration with Squidex"
+        },
+        "slug": {
+          "iv": "advanced-customization-and-integration-with-squidex"
+        },
+        "summary": {
+          "iv": "Empower your content strategy with Squidex, the ultimate Headless CMS: Master advanced customization and seamless integration."
+        },
+        "published": {
+          "iv": "2023-09-08T00:00:00Z"
+        },
+        "externalUrl": {
+          "iv": "https://squidex.io/post/advanced-customization-and-integration-with-squidex"
+        }
+      }
+    },
+    {
+      "id": "d55ea43b-2b33-6c54-9154-d3e18dd84af4",
+      "schema": "posts",
+      "status": "Published",
+      "data": {
+        "title": {
+          "iv": "Squidex 7.0 Release Candidate 3 released"
+        },
+        "slug": {
+          "iv": "squidex-7-0-release-candidate-3-released"
+        },
+        "summary": {
+          "iv": "The hopefully last release candidate for 7.0 has been released and this is a good moment to introduce the new changes of this major version. This version has been battle tested with existing databases and a lot of new API tests that also covers areas of the product that have not been tested automatically yet."
+        },
+        "published": {
+          "iv": "2022-08-16T00:00:00Z"
+        },
+        "externalUrl": {
+          "iv": "https://squidex.io/post/squidex-7.0-release-candidate-3-released"
+        }
+      }
+    },
+    {
+      "id": "c579f37f-5723-0557-94b4-18e0959f1b94",
+      "schema": "posts",
+      "status": "Published",
+      "data": {
+        "title": {
+          "iv": "New Feature: Content Embedding"
+        },
+        "slug": {
+          "iv": "new-feature-content-embedding"
+        },
+        "summary": {
+          "iv": "A new feature has just been landed that allows content embedding into text fields such as markdown or rich-text."
+        },
+        "published": {
+          "iv": "2022-05-23T00:00:00Z"
+        },
+        "externalUrl": {
+          "iv": "https://squidex.io/post/new-feature-content-embedding"
+        }
+      }
+    },
+    {
+      "id": "62001ac3-0fcd-7a94-4e18-f805fcd4f727",
+      "schema": "posts",
+      "status": "Published",
+      "data": {
+        "title": {
+          "iv": "Notifo is OpenSource now"
+        },
+        "slug": {
+          "iv": "notifo-is-opensource-now"
+        },
+        "summary": {
+          "iv": "Notifo is a general purpose notification framework. It has been developed for Squidex to be able to subscribe to changes for a single content item or schema, contributors or whatever you are interested in and to get push notifications when something changes. It is Open Source and available for everybody now."
+        },
+        "published": {
+          "iv": "2022-03-12T00:00:00Z"
+        },
+        "externalUrl": {
+          "iv": "https://squidex.io/post/notifo-is-opensource-now"
+        }
+      }
+    }
+  ]
+}

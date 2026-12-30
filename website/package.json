@@ -1,0 +1,51 @@
+{
+  "name": "website",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "typecheck": "next typegen && tsc --noEmit",
+    "lint": "eslint .",
+    "format": "prettier --write .",
+    "format:check": "prettier --check ."
+  },
+  "dependencies": {
+    "@fontsource-variable/dm-sans": "^6.0.1",
+    "@fontsource-variable/inter": "^6.0.1",
+    "@fontsource-variable/lexend": "^6.0.1",
+    "@fontsource-variable/lora": "^6.0.1",
+    "@fontsource-variable/manrope": "^5.0.0",
+    "@fontsource-variable/merriweather": "^6.0.1",
+    "@fontsource-variable/montserrat": "^6.0.1",
+    "@fontsource-variable/nunito": "^6.0.1",
+    "@fontsource-variable/open-sans": "^6.0.1",
+    "@fontsource-variable/playfair-display": "^6.0.1",
+    "@fontsource-variable/raleway": "^6.0.1",
+    "@fontsource-variable/roboto": "^6.0.1",
+    "@fontsource-variable/source-sans-3": "^6.0.1",
+    "@fontsource-variable/work-sans": "^6.0.1",
+    "@squidex/squidex": "^2.1.0",
+    "next": "^16.5.3",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "sanitize-html": "^2.19.0",
+    "server-only": "^0.0.1"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.3.5",
+    "@tailwindcss/typography": "^0.5.20",
+    "@types/node": "^24.0.0",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.0.0",
+    "@types/sanitize-html": "^2.0.0",
+    "daisyui": "^5.8.3",
+    "eslint": "^10.17.0",
+    "eslint-config-next": "^16.5.3",
+    "eslint-config-prettier": "^10.2.0",
+    "prettier": "^3.10.3",
+    "tailwindcss": "^4.3.5",
+    "typescript": "~5.9.0"
+  }
+}

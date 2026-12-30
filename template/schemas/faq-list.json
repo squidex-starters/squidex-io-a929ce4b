@@ -1,0 +1,25 @@
+{
+  "$schema": "./../__json/schema.json",
+  "name": "faq-list",
+  "isSingleton": false,
+  "schemaType": "Component",
+  "schema": {
+    "properties": {
+      "label": "Questions"
+    },
+    "isPublished": true,
+    "category": "Sections",
+    "fields": [
+      {
+        "name": "title",
+        "properties": {
+          "label": "Title",
+          "isRequired": true,
+          "fieldType": "String",
+          "editor": "Input"
+        },
+        "partitioning": "invariant"
+      }
+    ]
+  }
+}

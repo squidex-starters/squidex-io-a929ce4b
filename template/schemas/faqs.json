@@ -1,0 +1,50 @@
+{
+  "$schema": "./../__json/schema.json",
+  "name": "faqs",
+  "isSingleton": false,
+  "schemaType": "Default",
+  "schema": {
+    "properties": {
+      "label": "Questions"
+    },
+    "isPublished": true,
+    "fieldsInLists": [
+      "data.question",
+      "status"
+    ],
+    "fieldsInReferences": [
+      "data.question"
+    ],
+    "fields": [
+      {
+        "name": "question",
+        "properties": {
+          "label": "Question",
+          "isRequired": true,
+          "fieldType": "String",
+          "editor": "Input"
+        },
+        "partitioning": "invariant"
+      },
+      {
+        "name": "answer",
+        "properties": {
+          "label": "Answer",
+          "isRequired": true,
+          "fieldType": "String",
+          "editor": "TextArea"
+        },
+        "partitioning": "invariant"
+      },
+      {
+        "name": "order",
+        "properties": {
+          "label": "Order",
+          "fieldType": "Number",
+          "editor": "Input"
+        },
+        "partitioning": "invariant"
+      }
+    ]
+  }
+}

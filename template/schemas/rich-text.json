@@ -1,0 +1,25 @@
+{
+  "$schema": "./../__json/schema.json",
+  "name": "rich-text",
+  "isSingleton": false,
+  "schemaType": "Component",
+  "schema": {
+    "properties": {
+      "label": "Text"
+    },
+    "isPublished": true,
+    "category": "Sections",
+    "fields": [
+      {
+        "name": "text",
+        "properties": {
+          "label": "Text",
+          "isRequired": true,
+          "fieldType": "String",
+          "editor": "RichText"
+        },
+        "partitioning": "invariant"
+      }
+    ]
+  }
+}

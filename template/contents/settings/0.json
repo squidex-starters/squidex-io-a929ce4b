@@ -1,0 +1,181 @@
+{
+  "$schema": "./../../__json/contents.json",
+  "contents": [
+    {
+      "id": "0d472e25-9232-6e83-5390-848d17afed74",
+      "schema": "settings",
+      "status": "Published",
+      "data": {
+        "name": {
+          "iv": "Squidex"
+        },
+        "logo": {
+          "iv": [
+            "bf9da7b8-cd16-891d-ae30-34a5b895e264"
+          ]
+        },
+        "logoText": {
+          "iv": "squid"
+        },
+        "logoTextEnd": {
+          "iv": "ex"
+        },
+        "menu": {
+          "iv": [
+            {
+              "label": "Features",
+              "url": "/features"
+            },
+            {
+              "label": "Integrations",
+              "url": "/integrations"
+            },
+            {
+              "label": "Pricing",
+              "url": "/pricing"
+            },
+            {
+              "label": "Help and Support",
+              "url": "/help"
+            }
+          ]
+        },
+        "buttons": {
+          "iv": [
+            {
+              "label": "Log in",
+              "url": "https://cloud.squidex.io",
+              "style": "secondary"
+            },
+            {
+              "label": "Sign Up",
+              "url": "https://cloud.squidex.io",
+              "style": "primary"
+            }
+          ]
+        },
+        "footer": {
+          "iv": [
+            {
+              "group": "Company",
+              "label": "Cloud",
+              "url": "https://cloud.squidex.io"
+            },
+            {
+              "group": "Company",
+              "label": "Documentation",
+              "url": "https://docs.squidex.io"
+            },
+            {
+              "group": "Company",
+              "label": "Changelog",
+              "url": "https://squidex.io/changelog"
+            },
+            {
+              "group": "Company",
+              "label": "Status",
+              "url": "https://status.squidex.io"
+            },
+            {
+              "group": "Company",
+              "label": "Support",
+              "url": "https://support.squidex.io"
+            },
+            {
+              "group": "Company",
+              "label": "Pricing",
+              "url": "/pricing"
+            },
+            {
+              "group": "Company",
+              "label": "Blog",
+              "url": "/blog"
+            },
+            {
+              "group": "Compare Features",
+              "label": "Compare Features",
+              "url": "https://squidex.io/comparison"
+            },
+            {
+              "group": "Compare Features",
+              "label": "Squidex vs Directus",
+              "url": "/comparison/directus"
+            },
+            {
+              "group": "Compare Features",
+              "label": "Squidex vs Strapi",
+              "url": "/comparison/strapi"
+            },
+            {
+              "group": "Compare Features",
+              "label": "Squidex vs Prismic",
+              "url": "https://squidex.io/comparison/prismic"
+            },
+            {
+              "group": "Compare Features",
+              "label": "Squidex vs Hygraph",
+              "url": "https://squidex.io/comparison/hygraph"
+            },
+            {
+              "group": "Compare Features",
+              "label": "Squidex vs Contentful",
+              "url": "https://squidex.io/comparison/contentful"
+            },
+            {
+              "group": "About",
+              "label": "Terms of Use",
+              "url": "https://squidex.io/terms"
+            },
+            {
+              "group": "About",
+              "label": "Privacy",
+              "url": "https://squidex.io/privacy"
+            },
+            {
+              "group": "About",
+              "label": "Legal",
+              "url": "https://squidex.io/legal"
+            },
+            {
+              "group": "About",
+              "label": "Sitemap",
+              "url": "https://squidex.io/sitemap"
+            },
+            {
+              "group": "Follow Us",
+              "label": "LinkedIn",
+              "url": "https://www.linkedin.com/company/squidex"
+            },
+            {
+              "group": "Follow Us",
+              "label": "Twitter",
+              "url": "https://twitter.com/squidexcms"
+            },
+            {
+              "group": "Follow Us",
+              "label": "Github",
+              "url": "https://github.com/squidex/squidex"
+            },
+            {
+              "group": "Follow Us",
+              "label": "Medium",
+              "url": "https://medium.com/squidex"
+            }
+          ]
+        },
+        "ctaTitle": {
+          "iv": "Ready to give it a try?"
+        },
+        "ctaText": {
+          "iv": "Create a free account and build your own content database"
+        },
+        "ctaLabel": {
+          "iv": "Create a free Account"
+        },
+        "ctaUrl": {
+          "iv": "https://cloud.squidex.io"
+        }
+      }
+    }
+  ]
+}

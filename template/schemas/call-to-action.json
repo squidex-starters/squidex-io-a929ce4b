@@ -1,0 +1,84 @@
+{
+  "$schema": "./../__json/schema.json",
+  "name": "call-to-action",
+  "isSingleton": false,
+  "schemaType": "Component",
+  "schema": {
+    "properties": {
+      "label": "Box with a button"
+    },
+    "isPublished": true,
+    "category": "Sections",
+    "fields": [
+      {
+        "name": "title",
+        "properties": {
+          "label": "Title",
+          "isRequired": true,
+          "fieldType": "String",
+          "editor": "Input"
+        },
+        "partitioning": "invariant"
+      },
+      {
+        "name": "subtitle",
+        "properties": {
+          "label": "Subtitle",
+          "fieldType": "String",
+          "editor": "Input"
+        },
+        "partitioning": "invariant"
+      },
+      {
+        "name": "text",
+        "properties": {
+          "label": "Text",
+          "fieldType": "String",
+          "editor": "TextArea"
+        },
+        "partitioning": "invariant"
+      },
+      {
+        "name": "buttons",
+        "properties": {
+          "label": "Buttons",
+          "fieldType": "Array",
+          "calculatedDefaultValue": "EmptyArray"
+        },
+        "nested": [
+          {
+            "name": "label",
+            "properties": {
+              "label": "Label",
+              "isRequired": true,
+              "fieldType": "String",
+              "editor": "Input"
+            }
+          },
+          {
+            "name": "url",
+            "properties": {
+              "label": "Address",
+              "isRequired": true,
+              "fieldType": "String",
+              "editor": "Input"
+            }
+          },
+          {
+            "name": "style",
+            "properties": {
+              "label": "Style",
+              "fieldType": "String",
+              "editor": "Dropdown",
+              "allowedValues": [
+                "primary",
+                "secondary"
+              ]
+            }
+          }
+        ],
+        "partitioning": "invariant"
+      }
+    ]
+  }
+}

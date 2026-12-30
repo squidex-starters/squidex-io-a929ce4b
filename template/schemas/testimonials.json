@@ -1,0 +1,88 @@
+{
+  "$schema": "./../__json/schema.json",
+  "name": "testimonials",
+  "isSingleton": false,
+  "schemaType": "Default",
+  "schema": {
+    "properties": {
+      "label": "Customer quotes"
+    },
+    "isPublished": true,
+    "fieldsInLists": [
+      "data.name",
+      "data.company",
+      "status"
+    ],
+    "fieldsInReferences": [
+      "data.name"
+    ],
+    "fields": [
+      {
+        "name": "text",
+        "properties": {
+          "label": "Quote",
+          "isRequired": true,
+          "fieldType": "String",
+          "editor": "TextArea"
+        },
+        "partitioning": "invariant"
+      },
+      {
+        "name": "name",
+        "properties": {
+          "label": "Name",
+          "isRequired": true,
+          "fieldType": "String",
+          "editor": "Input"
+        },
+        "partitioning": "invariant"
+      },
+      {
+        "name": "company",
+        "properties": {
+          "label": "Company",
+          "fieldType": "String",
+          "editor": "Input"
+        },
+        "partitioning": "invariant"
+      },
+      {
+        "name": "photo",
+        "properties": {
+          "label": "Photo",
+          "fieldType": "Assets",
+          "expectedType": "Image",
+          "mustBeImage": true,
+          "maxItems": 1,
+          "resolveFirst": true,
+          "resolveImage": true,
+          "previewMode": "ImageAndFileName"
+        },
+        "partitioning": "invariant"
+      },
+      {
+        "name": "logo",
+        "properties": {
+          "label": "Logo of the company",
+          "fieldType": "Assets",
+          "expectedType": "Image",
+          "mustBeImage": true,
+          "maxItems": 1,
+          "resolveFirst": true,
+          "resolveImage": true,
+          "previewMode": "ImageAndFileName"
+        },
+        "partitioning": "invariant"
+      },
+      {
+        "name": "url",
+        "properties": {
+          "label": "Website of the company",
+          "fieldType": "String",
+          "editor": "Input"
+        },
+        "partitioning": "invariant"
+      }
+    ]
+  }
+}

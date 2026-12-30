@@ -1,0 +1,170 @@
+{
+  "$schema": "./../../__json/contents.json",
+  "contents": [
+    {
+      "id": "d07cbcc4-3373-c487-291b-9849f314b748",
+      "schema": "plans",
+      "status": "Published",
+      "data": {
+        "name": {
+          "iv": "Free"
+        },
+        "order": {
+          "iv": 1
+        },
+        "price": {
+          "iv": "Free"
+        },
+        "points": {
+          "iv": [
+            "20.000 API Calls",
+            "2 GB Traffic",
+            "500 MB Storage",
+            "2 Contributors"
+          ]
+        },
+        "missing": {
+          "iv": [
+            "Contents CDN",
+            "Assets CDN"
+          ]
+        },
+        "buttonLabel": {
+          "iv": "Signup"
+        },
+        "buttonUrl": {
+          "iv": "https://cloud.squidex.io"
+        },
+        "note": {
+          "iv": "Needs the following label on each website page or in your mobile applications:"
+        },
+        "noteImage": {
+          "iv": [
+            "e87d225f-1fe7-5f43-7ae9-a4772597633e"
+          ]
+        }
+      }
+    },
+    {
+      "id": "12e758bd-a849-4130-b6a0-0ef0c867f330",
+      "schema": "plans",
+      "status": "Published",
+      "data": {
+        "name": {
+          "iv": "Basic"
+        },
+        "order": {
+          "iv": 2
+        },
+        "price": {
+          "iv": "€ 19,00"
+        },
+        "period": {
+          "iv": "per month"
+        },
+        "yearly": {
+          "iv": "€ 190,00 per year"
+        },
+        "points": {
+          "iv": [
+            "150.000 API Calls",
+            "20 GB Traffic",
+            "5 GB Storage",
+            "10 Contributors"
+          ]
+        },
+        "missing": {
+          "iv": [
+            "Contents CDN",
+            "Assets CDN"
+          ]
+        },
+        "buttonLabel": {
+          "iv": "Try for free"
+        },
+        "buttonUrl": {
+          "iv": "https://cloud.squidex.io"
+        }
+      }
+    },
+    {
+      "id": "cdc306d8-5945-ae8d-22f1-655f913d5482",
+      "schema": "plans",
+      "status": "Published",
+      "data": {
+        "name": {
+          "iv": "Professional"
+        },
+        "order": {
+          "iv": 3
+        },
+        "badge": {
+          "iv": "Best Value"
+        },
+        "price": {
+          "iv": "€ 49,00"
+        },
+        "period": {
+          "iv": "per month"
+        },
+        "yearly": {
+          "iv": "€ 490,00 per year"
+        },
+        "points": {
+          "iv": [
+            "500.000 API Calls",
+            "50 GB Traffic",
+            "25 GB Storage",
+            "20 Contributors",
+            "Contents CDN",
+            "Assets CDN"
+          ]
+        },
+        "buttonLabel": {
+          "iv": "Try for free"
+        },
+        "buttonUrl": {
+          "iv": "https://cloud.squidex.io"
+        }
+      }
+    },
+    {
+      "id": "995de529-69e7-70ec-fe0c-3c1fc81b828f",
+      "schema": "plans",
+      "status": "Published",
+      "data": {
+        "name": {
+          "iv": "Business"
+        },
+        "order": {
+          "iv": 4
+        },
+        "price": {
+          "iv": "€ 99,00"
+        },
+        "period": {
+          "iv": "per month"
+        },
+        "yearly": {
+          "iv": "€ 990,00 per year"
+        },
+        "points": {
+          "iv": [
+            "1.500.000 API Calls",
+            "100 GB Traffic",
+            "100 GB Storage",
+            "50 Contributors",
+            "Contents CDN",
+            "Assets CDN"
+          ]
+        },
+        "buttonLabel": {
+          "iv": "Try for free"
+        },
+        "buttonUrl": {
+          "iv": "https://cloud.squidex.io"
+        }
+      }
+    }
+  ]
+}

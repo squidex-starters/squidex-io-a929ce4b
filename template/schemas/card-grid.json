@@ -1,0 +1,131 @@
+{
+  "$schema": "./../__json/schema.json",
+  "name": "card-grid",
+  "isSingleton": false,
+  "schemaType": "Component",
+  "schema": {
+    "properties": {
+      "label": "Card grid"
+    },
+    "isPublished": true,
+    "category": "Sections",
+    "fields": [
+      {
+        "name": "title",
+        "properties": {
+          "label": "Title",
+          "isRequired": true,
+          "fieldType": "String",
+          "editor": "Input"
+        },
+        "partitioning": "invariant"
+      },
+      {
+        "name": "intro",
+        "properties": {
+          "label": "Introduction",
+          "fieldType": "String",
+          "editor": "RichText"
+        },
+        "partitioning": "invariant"
+      },
+      {
+        "name": "anchor",
+        "properties": {
+          "label": "Anchor",
+          "fieldType": "String",
+          "editor": "Input"
+        },
+        "partitioning": "invariant"
+      },
+      {
+        "name": "style",
+        "properties": {
+          "label": "Style",
+          "fieldType": "String",
+          "editor": "Dropdown",
+          "allowedValues": [
+            "features",
+            "compare",
+            "pricing",
+            "support"
+          ]
+        },
+        "partitioning": "invariant"
+      },
+      {
+        "name": "cards",
+        "properties": {
+          "label": "Cards",
+          "fieldType": "Array",
+          "calculatedDefaultValue": "EmptyArray"
+        },
+        "nested": [
+          {
+            "name": "image",
+            "properties": {
+              "label": "Image",
+              "fieldType": "Assets",
+              "expectedType": "Image",
+              "mustBeImage": true,
+              "maxItems": 1,
+              "resolveFirst": true,
+              "resolveImage": true,
+              "previewMode": "ImageAndFileName"
+            }
+          },
+          {
+            "name": "title",
+            "properties": {
+              "label": "Title",
+              "isRequired": true,
+              "fieldType": "String",
+              "editor": "Input"
+            }
+          },
+          {
+            "name": "badge",
+            "properties": {
+              "label": "Badge",
+              "fieldType": "String",
+              "editor": "Input"
+            }
+          },
+          {
+            "name": "subtitle",
+            "properties": {
+              "label": "Subtitle or price",
+              "fieldType": "String",
+              "editor": "Input"
+            }
+          },
+          {
+            "name": "text",
+            "properties": {
+              "label": "Text",
+              "fieldType": "String",
+              "editor": "RichText"
+            }
+          },
+          {
+            "name": "linkLabel",
+            "properties": {
+              "label": "Label of the link",
+              "fieldType": "String",
+              "editor": "Input"
+            }
+          },
+          {
+            "name": "linkUrl",
+            "properties": {
+              "label": "Address of the link",
+              "fieldType": "String",
+              "editor": "Input"
+            }
+          }
+        ],
+        "partitioning": "invariant"
+      }
+    ]
+  }
+}

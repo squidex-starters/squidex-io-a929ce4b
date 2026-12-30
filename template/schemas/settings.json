@@ -1,0 +1,204 @@
+{
+  "$schema": "./../__json/schema.json",
+  "name": "settings",
+  "isSingleton": false,
+  "schemaType": "Singleton",
+  "schema": {
+    "properties": {
+      "label": "Settings"
+    },
+    "isPublished": true,
+    "fields": [
+      {
+        "name": "name",
+        "properties": {
+          "label": "Name of the website",
+          "isRequired": true,
+          "fieldType": "String",
+          "editor": "Input"
+        },
+        "partitioning": "invariant"
+      },
+      {
+        "name": "logo",
+        "properties": {
+          "label": "Logo",
+          "fieldType": "Assets",
+          "expectedType": "Image",
+          "mustBeImage": true,
+          "maxItems": 1,
+          "resolveFirst": true,
+          "resolveImage": true,
+          "previewMode": "ImageAndFileName"
+        },
+        "partitioning": "invariant"
+      },
+      {
+        "name": "logoText",
+        "properties": {
+          "label": "Logo text, first part",
+          "isRequired": true,
+          "fieldType": "String",
+          "editor": "Input"
+        },
+        "partitioning": "invariant"
+      },
+      {
+        "name": "logoTextEnd",
+        "properties": {
+          "label": "Logo text, highlighted end",
+          "fieldType": "String",
+          "editor": "Input"
+        },
+        "partitioning": "invariant"
+      },
+      {
+        "name": "menu",
+        "properties": {
+          "label": "Menu",
+          "fieldType": "Array",
+          "calculatedDefaultValue": "EmptyArray"
+        },
+        "nested": [
+          {
+            "name": "label",
+            "properties": {
+              "label": "Label",
+              "isRequired": true,
+              "fieldType": "String",
+              "editor": "Input"
+            }
+          },
+          {
+            "name": "url",
+            "properties": {
+              "label": "Address",
+              "isRequired": true,
+              "fieldType": "String",
+              "editor": "Input"
+            }
+          }
+        ],
+        "partitioning": "invariant"
+      },
+      {
+        "name": "buttons",
+        "properties": {
+          "label": "Buttons",
+          "fieldType": "Array",
+          "calculatedDefaultValue": "EmptyArray"
+        },
+        "nested": [
+          {
+            "name": "label",
+            "properties": {
+              "label": "Label",
+              "isRequired": true,
+              "fieldType": "String",
+              "editor": "Input"
+            }
+          },
+          {
+            "name": "url",
+            "properties": {
+              "label": "Address",
+              "isRequired": true,
+              "fieldType": "String",
+              "editor": "Input"
+            }
+          },
+          {
+            "name": "style",
+            "properties": {
+              "label": "Style",
+              "fieldType": "String",
+              "editor": "Dropdown",
+              "allowedValues": [
+                "primary",
+                "secondary"
+              ]
+            }
+          }
+        ],
+        "partitioning": "invariant"
+      },
+      {
+        "name": "footer",
+        "properties": {
+          "label": "Footer",
+          "fieldType": "Array",
+          "calculatedDefaultValue": "EmptyArray"
+        },
+        "nested": [
+          {
+            "name": "group",
+            "properties": {
+              "label": "Group",
+              "fieldType": "String",
+              "editor": "Input"
+            }
+          },
+          {
+            "name": "label",
+            "properties": {
+              "label": "Label",
+              "isRequired": true,
+              "fieldType": "String",
+              "editor": "Input"
+            }
+          },
+          {
+            "name": "url",
+            "properties": {
+              "label": "Address",
+              "isRequired": true,
+              "fieldType": "String",
+              "editor": "Input"
+            }
+          }
+        ],
+        "partitioning": "invariant"
+      },
+      {
+        "name": "ctaTitle",
+        "properties": {
+          "label": "Closing banner: title",
+          "isRequired": true,
+          "fieldType": "String",
+          "editor": "Input"
+        },
+        "partitioning": "invariant"
+      },
+      {
+        "name": "ctaText",
+        "properties": {
+          "label": "Closing banner: text",
+          "isRequired": true,
+          "fieldType": "String",
+          "editor": "Input"
+        },
+        "partitioning": "invariant"
+      },
+      {
+        "name": "ctaLabel",
+        "properties": {
+          "label": "Closing banner: button",
+          "isRequired": true,
+          "fieldType": "String",
+          "editor": "Input"
+        },
+        "partitioning": "invariant"
+      },
+      {
+        "name": "ctaUrl",
+        "properties": {
+          "label": "Closing banner: address",
+          "isRequired": true,
+          "fieldType": "String",
+          "editor": "Input"
+        },
+        "partitioning": "invariant"
+      }
+    ]
+  }
+}

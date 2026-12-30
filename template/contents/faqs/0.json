@@ -1,0 +1,165 @@
+{
+  "$schema": "./../../__json/contents.json",
+  "contents": [
+    {
+      "id": "66280b14-d39f-95f4-85b0-15dbe4a46d6e",
+      "schema": "faqs",
+      "status": "Published",
+      "data": {
+        "question": {
+          "iv": "What happens when I exceed the API limits?"
+        },
+        "answer": {
+          "iv": "The API limits are included contingents in each plan. Additional calls will be charged for 0.2€ / 1000 API Calls at the end of the month using the last active plan. In addition to that, each plan has also a limit of three times the API limit. The limit for the free plan is 20.000 API calls and all paid plans have a limit of 3 times the included API calls. For example the Basic plan has a limit of 450.000 API Calls. When you reach the limit your API calls get blocked, but we will inform you when we can foresee that you will reach your contingent."
+        },
+        "order": {
+          "iv": 1
+        }
+      }
+    },
+    {
+      "id": "03549b12-36a3-58c7-e4b3-9289b46bfef4",
+      "schema": "faqs",
+      "status": "Published",
+      "data": {
+        "question": {
+          "iv": "Do I need a credit card to signup for Squidex?"
+        },
+        "answer": {
+          "iv": "No, you can start with the Free plan and use all features for free. When you want to upgrade to another plan you need a credit card for the purchase."
+        },
+        "order": {
+          "iv": 2
+        }
+      }
+    },
+    {
+      "id": "b33bb2c0-0bd1-deef-47ba-9c54b6ede07e",
+      "schema": "faqs",
+      "status": "Published",
+      "data": {
+        "question": {
+          "iv": "What is the Enterprise plan?"
+        },
+        "answer": {
+          "iv": "The Enterprise plan is a support package, which is independent from hosting. If you use Cloud offering or self hosting, we can support you with technical support for content-modeling, extensions, monitoring and hosting."
+        },
+        "order": {
+          "iv": 3
+        }
+      }
+    },
+    {
+      "id": "94316343-4b31-bda3-b71e-fb29f91b0fdf",
+      "schema": "faqs",
+      "status": "Published",
+      "data": {
+        "question": {
+          "iv": "What happens when I exceed the traffic limit?"
+        },
+        "answer": {
+          "iv": "The Traffic limits are included in each plan. If you reach your limit, you app stays active and alive but additional traffic will be charged for 0,13€ / GB. We forward our traffic costs from Google Cloud (https://cloud.google.com/compute/network-pricing?hl=en) to our customers, with only a small surcharge on top for the additional billing costs from our side."
+        },
+        "order": {
+          "iv": 4
+        }
+      }
+    },
+    {
+      "id": "f4c5ca65-7cd8-d799-e6e7-a96f07c7ec30",
+      "schema": "faqs",
+      "status": "Published",
+      "data": {
+        "question": {
+          "iv": "Do you have discount for yearly packages?"
+        },
+        "answer": {
+          "iv": "All packages are also available as a yearly option. You get 2 months for free per year."
+        },
+        "order": {
+          "iv": 5
+        }
+      }
+    },
+    {
+      "id": "e62cc7d0-8a96-3966-9829-0603ab23059f",
+      "schema": "faqs",
+      "status": "Published",
+      "data": {
+        "question": {
+          "iv": "Can I move from the cloud to a self hosted solution or back?"
+        },
+        "answer": {
+          "iv": "Yes, Squidex provides backup functionality out of the box. You can create a backup in the cloud and then restore this backup in your own installation. You can also open a support request to restore a backup in the Cloud."
+        },
+        "order": {
+          "iv": 6
+        }
+      }
+    },
+    {
+      "id": "adca0c3b-3224-6817-f420-af15646a9487",
+      "schema": "faqs",
+      "status": "Published",
+      "data": {
+        "question": {
+          "iv": "Are there any differences between Cloud and self-hosted version?"
+        },
+        "answer": {
+          "iv": "No, the features are almost identical. There are some small differences around hosting, logging, payment and usage tracking, that are solely added to the Cloud version."
+        },
+        "order": {
+          "iv": 7
+        }
+      }
+    },
+    {
+      "id": "8257a808-f0cd-f8cb-7442-a8ef541d5936",
+      "schema": "faqs",
+      "status": "Published",
+      "data": {
+        "question": {
+          "iv": "How do I receive a Service Level Agreement?"
+        },
+        "answer": {
+          "iv": "Service Level Agreements are available in our Enterprise Plans but feel free to reach out to our team about your specific requests and we will see how we can best meet your needs."
+        },
+        "order": {
+          "iv": 8
+        }
+      }
+    },
+    {
+      "id": "6fe2c321-3a62-625a-7262-b028cf5e69a2",
+      "schema": "faqs",
+      "status": "Published",
+      "data": {
+        "question": {
+          "iv": "Are there custom pricing options available?"
+        },
+        "answer": {
+          "iv": "Yes! We understand that every business has different needs. Our goal is to provide you with the tools that can help you achieve your vision for your company. Just contact us and will work with you to find the best solution for your company."
+        },
+        "order": {
+          "iv": 9
+        }
+      }
+    },
+    {
+      "id": "b5c2d431-339c-5af1-606c-2dd0891782fa",
+      "schema": "faqs",
+      "status": "Published",
+      "data": {
+        "question": {
+          "iv": "What are my payment options?"
+        },
+        "answer": {
+          "iv": "We accept credit cards from all major credit card providers. If you need more payment options you can contact us."
+        },
+        "order": {
+          "iv": 10
+        }
+      }
+    }
+  ]
+}

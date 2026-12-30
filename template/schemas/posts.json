@@ -1,0 +1,124 @@
+{
+  "$schema": "./../__json/schema.json",
+  "name": "posts",
+  "isSingleton": false,
+  "schemaType": "Default",
+  "schema": {
+    "properties": {
+      "label": "Blog posts"
+    },
+    "isPublished": true,
+    "fieldsInLists": [
+      "data.title",
+      "data.slug",
+      "status"
+    ],
+    "fieldsInReferences": [
+      "data.title"
+    ],
+    "fields": [
+      {
+        "name": "title",
+        "properties": {
+          "label": "Title",
+          "isRequired": true,
+          "fieldType": "String",
+          "editor": "Input"
+        },
+        "partitioning": "invariant"
+      },
+      {
+        "name": "slug",
+        "properties": {
+          "label": "Slug",
+          "isRequired": true,
+          "fieldType": "String",
+          "editor": "Slug",
+          "isUnique": true,
+          "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$",
+          "patternMessage": "Use lowercase letters, numbers and dashes only."
+        },
+        "partitioning": "invariant"
+      },
+      {
+        "name": "summary",
+        "properties": {
+          "label": "Summary",
+          "isRequired": true,
+          "fieldType": "String",
+          "editor": "TextArea"
+        },
+        "partitioning": "invariant"
+      },
+      {
+        "name": "published",
+        "properties": {
+          "label": "Published",
+          "isRequired": true,
+          "fieldType": "DateTime",
+          "editor": "Date"
+        },
+        "partitioning": "invariant"
+      },
+      {
+        "name": "readTime",
+        "properties": {
+          "label": "Reading time",
+          "fieldType": "String",
+          "editor": "Input"
+        },
+        "partitioning": "invariant"
+      },
+      {
+        "name": "externalUrl",
+        "properties": {
+          "label": "Address on the old website",
+          "hints": "Only for posts without a text.",
+          "fieldType": "String",
+          "editor": "Input"
+        },
+        "partitioning": "invariant"
+      },
+      {
+        "name": "parts",
+        "properties": {
+          "label": "Text",
+          "fieldType": "Array",
+          "calculatedDefaultValue": "EmptyArray"
+        },
+        "nested": [
+          {
+            "name": "text",
+            "properties": {
+              "label": "Text",
+              "fieldType": "String",
+              "editor": "RichText"
+            }
+          },
+          {
+            "name": "image",
+            "properties": {
+              "label": "Image after the text",
+              "fieldType": "Assets",
+              "expectedType": "Image",
+              "mustBeImage": true,
+              "maxItems": 1,
+              "resolveFirst": true,
+              "resolveImage": true,
+              "previewMode": "ImageAndFileName"
+            }
+          },
+          {
+            "name": "imageAlt",
+            "properties": {
+              "label": "Description of the image",
+              "fieldType": "String",
+              "editor": "Input"
+            }
+          }
+        ],
+        "partitioning": "invariant"
+      }
+    ]
+  }
+}

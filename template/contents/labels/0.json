@@ -1,0 +1,39 @@
+{
+  "$schema": "./../../__json/contents.json",
+  "contents": [
+    {
+      "id": "cb1a38f0-62ee-3526-daa5-3560a1609d67",
+      "schema": "labels",
+      "status": "Published",
+      "data": {
+        "blogTitle": {
+          "iv": "Squidex Blog, Updates and News"
+        },
+        "lastUpdate": {
+          "iv": "Last Update"
+        },
+        "home": {
+          "iv": "Home"
+        },
+        "blog": {
+          "iv": "Blog"
+        },
+        "backToAll": {
+          "iv": "Back to all posts"
+        },
+        "previousPost": {
+          "iv": "Previous post"
+        },
+        "nextPost": {
+          "iv": "Next post"
+        },
+        "olderPosts": {
+          "iv": "Next"
+        },
+        "olderPostsUrl": {
+          "iv": "https://squidex.io/blog/2"
+        }
+      }
+    }
+  ]
+}

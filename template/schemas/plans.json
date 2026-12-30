@@ -1,0 +1,139 @@
+{
+  "$schema": "./../__json/schema.json",
+  "name": "plans",
+  "isSingleton": false,
+  "schemaType": "Default",
+  "schema": {
+    "properties": {
+      "label": "Cloud plans"
+    },
+    "isPublished": true,
+    "fieldsInLists": [
+      "data.name",
+      "data.badge",
+      "status"
+    ],
+    "fieldsInReferences": [
+      "data.name"
+    ],
+    "fields": [
+      {
+        "name": "name",
+        "properties": {
+          "label": "Name",
+          "isRequired": true,
+          "fieldType": "String",
+          "editor": "Input"
+        },
+        "partitioning": "invariant"
+      },
+      {
+        "name": "order",
+        "properties": {
+          "label": "Order",
+          "fieldType": "Number",
+          "editor": "Input"
+        },
+        "partitioning": "invariant"
+      },
+      {
+        "name": "badge",
+        "properties": {
+          "label": "Badge",
+          "fieldType": "String",
+          "editor": "Input"
+        },
+        "partitioning": "invariant"
+      },
+      {
+        "name": "price",
+        "properties": {
+          "label": "Price",
+          "isRequired": true,
+          "fieldType": "String",
+          "editor": "Input"
+        },
+        "partitioning": "invariant"
+      },
+      {
+        "name": "period",
+        "properties": {
+          "label": "Period",
+          "fieldType": "String",
+          "editor": "Input"
+        },
+        "partitioning": "invariant"
+      },
+      {
+        "name": "yearly",
+        "properties": {
+          "label": "Price per year",
+          "fieldType": "String",
+          "editor": "Input"
+        },
+        "partitioning": "invariant"
+      },
+      {
+        "name": "points",
+        "properties": {
+          "label": "Included",
+          "fieldType": "Tags",
+          "editor": "Tags"
+        },
+        "partitioning": "invariant"
+      },
+      {
+        "name": "missing",
+        "properties": {
+          "label": "Not included",
+          "fieldType": "Tags",
+          "editor": "Tags"
+        },
+        "partitioning": "invariant"
+      },
+      {
+        "name": "buttonLabel",
+        "properties": {
+          "label": "Label of the button",
+          "isRequired": true,
+          "fieldType": "String",
+          "editor": "Input"
+        },
+        "partitioning": "invariant"
+      },
+      {
+        "name": "buttonUrl",
+        "properties": {
+          "label": "Address of the button",
+          "isRequired": true,
+          "fieldType": "String",
+          "editor": "Input"
+        },
+        "partitioning": "invariant"
+      },
+      {
+        "name": "note",
+        "properties": {
+          "label": "Note",
+          "fieldType": "String",
+          "editor": "TextArea"
+        },
+        "partitioning": "invariant"
+      },
+      {
+        "name": "noteImage",
+        "properties": {
+          "label": "Image of the note",
+          "fieldType": "Assets",
+          "expectedType": "Image",
+          "mustBeImage": true,
+          "maxItems": 1,
+          "resolveFirst": true,
+          "resolveImage": true,
+          "previewMode": "ImageAndFileName"
+        },
+        "partitioning": "invariant"
+      }
+    ]
+  }
+}

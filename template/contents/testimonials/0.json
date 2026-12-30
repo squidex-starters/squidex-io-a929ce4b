@@ -1,0 +1,176 @@
+{
+  "$schema": "./../../__json/contents.json",
+  "contents": [
+    {
+      "id": "9c52c004-c229-005a-1a6f-50a49e92fff5",
+      "schema": "testimonials",
+      "status": "Published",
+      "data": {
+        "text": {
+          "iv": "Squidex allowed us to extend our materials platform with rich content quickly.\n\nThe API is intuitive and easy to use, which allowed us to incorporate it in exactly the way we wanted - which ultimately helps us to deliver more value to our customers by educating them about materials and their usage.\n\nIn case of any issues, support was always nice, friendly and helpful."
+        },
+        "name": {
+          "iv": "Christian Uhl"
+        },
+        "company": {
+          "iv": "Matmatch GmbH"
+        },
+        "photo": {
+          "iv": [
+            "e88551da-310b-601d-bb62-defaa788ab85"
+          ]
+        },
+        "logo": {
+          "iv": [
+            "6ac28ea5-6617-a562-bc55-eb68ada67628"
+          ]
+        }
+      }
+    },
+    {
+      "id": "6b22791f-e474-5ce1-af37-d31c9ba97a73",
+      "schema": "testimonials",
+      "status": "Published",
+      "data": {
+        "text": {
+          "iv": "Squidex is a very developer friendly CMS. Not only do you get a lots of options but you can actually run it all on your own premise and infrastructure. Together with the admin interface this made Squidex very appealing to us.\n\nThe documentation is excellent and you can get started using Squidex before finishing a cup of coffee. Squidex is evolving and with every update the interface becomes easier and better to use.\n\nThe support is great where the Squidex team tries to help whenever they can. Even going as far as providing detailed debugging help.\n\nWe have chosen Squidex as the solution to replace a legacy keystone."
+        },
+        "name": {
+          "iv": "Alexander Alemayhu"
+        },
+        "company": {
+          "iv": "Fortress Reklamebyrå AS"
+        },
+        "photo": {
+          "iv": [
+            "2bd690ab-e189-e15a-5b32-da28dca3ba1e"
+          ]
+        },
+        "logo": {
+          "iv": [
+            "4ce2339c-d0a3-005e-0384-4edb540ec8f3"
+          ]
+        },
+        "url": {
+          "iv": "https://fortress.no/"
+        }
+      }
+    },
+    {
+      "id": "c5a88269-0ca8-8d36-3d15-e2ab5ca4f533",
+      "schema": "testimonials",
+      "status": "Published",
+      "data": {
+        "text": {
+          "iv": "Using squidex enables us to have a worry-free and fast management of our dynamic website content and even for business-related configurations. With the easy REST API, we included it within an hour in our application and had the content management available for our non technical people, without having to build an administration UI.\n\nThe support is very quick and we even got new features we needed for free in a short period of time. We strongly recommend it to other developers to get a fast, reliable and smooth solution."
+        },
+        "name": {
+          "iv": "Boas Enkler - CTO"
+        },
+        "company": {
+          "iv": "Green Parrot GmbH"
+        },
+        "photo": {
+          "iv": [
+            "0ef5110d-b3ae-68ae-e659-1c7725d33acc"
+          ]
+        },
+        "logo": {
+          "iv": [
+            "e8c714c7-46ff-3c78-0264-eaa2982ec604"
+          ]
+        },
+        "url": {
+          "iv": "https://busradar.com"
+        }
+      }
+    },
+    {
+      "id": "9123d0ab-8432-e573-2ffd-855722f9ed78",
+      "schema": "testimonials",
+      "status": "Published",
+      "data": {
+        "text": {
+          "iv": "Squidex stands out above every other content management system. It is powerful, flexible and simple to use. Even better, it is very easy to extend to meet the needs of our clients.\n\nSebastian has been fantastic to work with, from providing support to constantly adding new features and improving performance.\n\nWe would recommend Squidex to anyone looking for an api first content management system."
+        },
+        "name": {
+          "iv": "Derek Begnoche - Lead Engineer"
+        },
+        "company": {
+          "iv": "CivicPlus"
+        },
+        "photo": {
+          "iv": [
+            "38f698ea-f4d7-ab25-d31d-f5fa3766557d"
+          ]
+        },
+        "logo": {
+          "iv": [
+            "81a5d880-677a-4fb7-7644-6bc7c897b254"
+          ]
+        },
+        "url": {
+          "iv": "https://www.civicplus.com/"
+        }
+      }
+    },
+    {
+      "id": "a4f20910-cd9a-f8d0-ea3f-f1780b2c98f2",
+      "schema": "testimonials",
+      "status": "Published",
+      "data": {
+        "text": {
+          "iv": "Squidex offers us a flexible and easy to use content management system as a service. With the API driven approach we can easily create our own front-end website in our preferred technology stack.\n\nWe highly recommend it when creating your blog, landingpage or product catalogus."
+        },
+        "name": {
+          "iv": "Jeroen van den Burg"
+        },
+        "company": {
+          "iv": "Woonz.nl"
+        },
+        "photo": {
+          "iv": [
+            "6f992a73-9e01-35a5-490e-15e4617f1ce6"
+          ]
+        },
+        "logo": {
+          "iv": [
+            "f71bd4ae-b520-e43d-c7a6-a05e38fe158a"
+          ]
+        },
+        "url": {
+          "iv": "https://woonz.nl"
+        }
+      }
+    },
+    {
+      "id": "b6ce00fd-ac6b-72c9-66a4-b842509d0b69",
+      "schema": "testimonials",
+      "status": "Published",
+      "data": {
+        "text": {
+          "iv": "When I ran Squidex I was radically impressed with how feature complete, attractive and stable it was compared to other offerings. In addition, it fit our architecture perfectly with support for MongoDb and advanced clustering.\n\nWe’re running multiple nodes in production and it’s been lightening fast and worry free.\n\nThe non-programmers love the simplicity of the UI and the access to data previously unavailable for them to admin."
+        },
+        "name": {
+          "iv": "Jaben Cargman – Project Lead"
+        },
+        "company": {
+          "iv": "CaptiveAire Inc."
+        },
+        "photo": {
+          "iv": [
+            "007ab63f-3a0b-8038-3ac7-339b976fc867"
+          ]
+        },
+        "logo": {
+          "iv": [
+            "bbc40aa7-2709-9aa8-e5cf-bfa050856aa3"
+          ]
+        },
+        "url": {
+          "iv": "https://www.captiveaire.com/"
+        }
+      }
+    }
+  ]
+}

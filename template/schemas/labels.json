@@ -1,0 +1,104 @@
+{
+  "$schema": "./../__json/schema.json",
+  "name": "labels",
+  "isSingleton": false,
+  "schemaType": "Singleton",
+  "schema": {
+    "properties": {
+      "label": "Labels"
+    },
+    "isPublished": true,
+    "fields": [
+      {
+        "name": "blogTitle",
+        "properties": {
+          "label": "Title of the blog",
+          "isRequired": true,
+          "fieldType": "String",
+          "editor": "Input"
+        },
+        "partitioning": "invariant"
+      },
+      {
+        "name": "lastUpdate",
+        "properties": {
+          "label": "Last update",
+          "isRequired": true,
+          "fieldType": "String",
+          "editor": "Input"
+        },
+        "partitioning": "invariant"
+      },
+      {
+        "name": "home",
+        "properties": {
+          "label": "Home",
+          "isRequired": true,
+          "fieldType": "String",
+          "editor": "Input"
+        },
+        "partitioning": "invariant"
+      },
+      {
+        "name": "blog",
+        "properties": {
+          "label": "Blog",
+          "isRequired": true,
+          "fieldType": "String",
+          "editor": "Input"
+        },
+        "partitioning": "invariant"
+      },
+      {
+        "name": "backToAll",
+        "properties": {
+          "label": "Back to all posts",
+          "isRequired": true,
+          "fieldType": "String",
+          "editor": "Input"
+        },
+        "partitioning": "invariant"
+      },
+      {
+        "name": "previousPost",
+        "properties": {
+          "label": "Previous post",
+          "isRequired": true,
+          "fieldType": "String",
+          "editor": "Input"
+        },
+        "partitioning": "invariant"
+      },
+      {
+        "name": "nextPost",
+        "properties": {
+          "label": "Next post",
+          "isRequired": true,
+          "fieldType": "String",
+          "editor": "Input"
+        },
+        "partitioning": "invariant"
+      },
+      {
+        "name": "olderPosts",
+        "properties": {
+          "label": "Link to older posts",
+          "isRequired": true,
+          "fieldType": "String",
+          "editor": "Input"
+        },
+        "partitioning": "invariant"
+      },
+      {
+        "name": "olderPostsUrl",
+        "properties": {
+          "label": "Address of older posts",
+          "isRequired": true,
+          "fieldType": "String",
+          "editor": "Input"
+        },
+        "partitioning": "invariant"
+      }
+    ]
+  }
+}

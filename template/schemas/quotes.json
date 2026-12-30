@@ -1,0 +1,38 @@
+{
+  "$schema": "./../__json/schema.json",
+  "name": "quotes",
+  "isSingleton": false,
+  "schemaType": "Component",
+  "schema": {
+    "properties": {
+      "label": "Customer quotes"
+    },
+    "isPublished": true,
+    "category": "Sections",
+    "fields": [
+      {
+        "name": "title",
+        "properties": {
+          "label": "Title",
+          "fieldType": "String",
+          "editor": "Input"
+        },
+        "partitioning": "invariant"
+      },
+      {
+        "name": "testimonials",
+        "properties": {
+          "label": "Quotes",
+          "isRequired": true,
+          "fieldType": "References",
+          "editor": "List",
+          "resolveReference": false,
+          "schemaIds": [
+            "testimonials"
+          ]
+        },
+        "partitioning": "invariant"
+      }
+    ]
+  }
+}

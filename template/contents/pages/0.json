@@ -1,0 +1,954 @@
+{
+  "$schema": "./../../__json/contents.json",
+  "contents": [
+    {
+      "id": "ebadf285-e57f-fd3f-78a7-3adbd8dc1a34",
+      "schema": "pages",
+      "status": "Published",
+      "data": {
+        "title": {
+          "iv": "Squidex - an OpenSource Headless CMS, a CMS with an API"
+        },
+        "slug": {
+          "iv": "home"
+        },
+        "description": {
+          "iv": "Squidex is 100% Open Source Headless CMS software with a high quality code base, centralized, structured and with seamless integrations to other systems."
+        },
+        "showCta": {
+          "iv": false
+        },
+        "sections": {
+          "iv": [
+            {
+              "schemaId": "hero",
+              "badge": "NEW",
+              "eyebrow": "Support for PostgreSQL, MySQL and SQL-Server",
+              "title": "how",
+              "highlight": "modern",
+              "titleEnd": "companies manage",
+              "highlightEnd": "content",
+              "text": "One platform, centralized, connected, scalable.\nCreate once, publish everywhere — apps, websites, and server applications.",
+              "buttons": [
+                {
+                  "label": "Signup for free",
+                  "url": "https://cloud.squidex.io",
+                  "style": "primary"
+                },
+                {
+                  "label": "Learn More",
+                  "url": "/#features",
+                  "style": "secondary"
+                }
+              ],
+              "points": [
+                "Open Source (MIT)",
+                "GDPR Compliant",
+                "Secure"
+              ],
+              "image": [
+                "71e494f1-7742-a9fb-593b-9742b2426e72"
+              ],
+              "imageAlt": "Content versioning in the Squidex management UI"
+            },
+            {
+              "schemaId": "card-grid",
+              "title": "Core Features",
+              "intro": "<p>We know there are dozens of headless CMS platforms out there.<br>But Squidex is <strong>Open Source and truly unique</strong>. Here’s what sets us apart:</p>",
+              "anchor": "features",
+              "style": "features",
+              "cards": [
+                {
+                  "image": [
+                    "1d27bdf6-d092-95f6-cd2d-86379a1d54a3"
+                  ],
+                  "title": "Content Versioning",
+                  "subtitle": "Never lose a change",
+                  "text": "<p>Squidex tracks every update with full version history. Instantly compare versions, roll back when needed, and view detailed audit logs showing exactly who did what—and when.</p>"
+                },
+                {
+                  "image": [
+                    "604a10d4-6c48-ca6f-6f84-efe4267dbce2"
+                  ],
+                  "title": "Seamless Integrations",
+                  "subtitle": "Automate everything.",
+                  "text": "<p>Every action in Squidex triggers an event—so you can connect to any external system. Automatically publish blog posts to Medium, post tweets, or sync updates the moment content changes</p>"
+                },
+                {
+                  "image": [
+                    "047df0de-2e32-31fc-85af-9881baad939b"
+                  ],
+                  "title": "Workflow System",
+                  "subtitle": "Your rules, your workflow.",
+                  "text": "<p>Define who can create, review, and publish content. Squidex gives you full control with a powerful, customizable workflow engine designed to match even the most complex team structures.</p>"
+                },
+                {
+                  "image": [
+                    "adb5698f-faee-b715-a983-59e022b7d296"
+                  ],
+                  "title": "Powerful API",
+                  "subtitle": "Integrate like a PRO.",
+                  "text": "<p>Access and control everything with a robust REST API built on modern standards like OpenAPI and OpenID Connect. Ideal for automation, CI/CD pipelines, and multi-language development environments.</p>"
+                },
+                {
+                  "image": [
+                    "ead6eaa3-ebd5-8345-f315-c0abfa1558ea"
+                  ],
+                  "title": "GraphQL Endpoint",
+                  "subtitle": "Get exactly what you need.",
+                  "text": "<p>Pull precise data from our GraphQL endpoint—no more over-fetching. Plus, use subscriptions for real-time updates directly in your website or app.</p>"
+                },
+                {
+                  "image": [
+                    "f7d94ac5-4c50-1d98-d17d-dd63db5ab337"
+                  ],
+                  "title": "Quick & Easy to Host",
+                  "subtitle": "Deploy anywhere.",
+                  "text": "<p>Squidex runs on any platform—via Docker or OS-specific binaries. Hosting in the cloud? Use our ready-to-go Helm charts for Kubernetes and scale effortlessly.</p>"
+                },
+                {
+                  "image": [
+                    "0ca9caaf-347f-1d8e-6556-612dc409b682"
+                  ],
+                  "title": "Built for Performance",
+                  "subtitle": "Speed at scale.",
+                  "text": "<p>Powered by blazing-fast .NET 10, Squidex handles hundreds of thousands of content items with ease. Built from the ground up for high performance and low latency.</p>"
+                },
+                {
+                  "image": [
+                    "6b09614f-2a4a-f01d-0237-0f4d5208211a"
+                  ],
+                  "title": "Administration Tools",
+                  "subtitle": "Command your content.",
+                  "text": "<p>The CLI lets you sync data between instances, import/export assets, and manage configurations—fast and efficiently.</p>"
+                },
+                {
+                  "image": [
+                    "2ab9e3f7-d945-a63e-c5c0-68303b258940"
+                  ],
+                  "title": "Integrated Backup & Recovery",
+                  "subtitle": "Peace of mind, built-in.",
+                  "text": "<p>Move between on-premise and cloud with ease. With integrated backup and restore, your content is always safe—and always in your control.</p>"
+                }
+              ]
+            },
+            {
+              "schemaId": "rich-text",
+              "text": "<h2>Try the API</h2><p>Test live API responses with actual CMS content.</p><pre><code>query {\n  queryAssets(top: 1) {\n    id,\n    url,\n    metadata\n  }\n\n  queryBlogContents(top:2) {\n    id,\n    flatData {\n      slug,\n      text\n    }\n  },\n}</code></pre>"
+            },
+            {
+              "schemaId": "quotes",
+              "title": "What Users say about Squidex",
+              "testimonials": [
+                "9c52c004-c229-005a-1a6f-50a49e92fff5",
+                "6b22791f-e474-5ce1-af37-d31c9ba97a73",
+                "c5a88269-0ca8-8d36-3d15-e2ab5ca4f533",
+                "9123d0ab-8432-e573-2ffd-855722f9ed78",
+                "a4f20910-cd9a-f8d0-ea3f-f1780b2c98f2",
+                "b6ce00fd-ac6b-72c9-66a4-b842509d0b69"
+              ]
+            },
+            {
+              "schemaId": "card-grid",
+              "title": "Comparison with other CMS",
+              "style": "compare",
+              "cards": [
+                {
+                  "image": [
+                    "d986a76a-a1f3-db27-783a-5f66431012a5"
+                  ],
+                  "title": "Squidex vs Directus",
+                  "text": "<p>An objective price and feature comparison.</p>",
+                  "linkLabel": "Compare",
+                  "linkUrl": "/comparison/directus"
+                },
+                {
+                  "image": [
+                    "531a4aeb-a0ec-ae8d-55a9-07e5ccea74ed"
+                  ],
+                  "title": "Squidex vs Strapi",
+                  "text": "<p>An objective price and feature comparison.</p>",
+                  "linkLabel": "Compare",
+                  "linkUrl": "/comparison/strapi"
+                },
+                {
+                  "image": [
+                    "1589644f-58f7-e7ca-78e0-82e3b34434bc"
+                  ],
+                  "title": "Squidex vs Prismic",
+                  "text": "<p>An objective price and feature comparison.</p>",
+                  "linkLabel": "Compare",
+                  "linkUrl": "https://squidex.io/comparison/prismic"
+                },
+                {
+                  "image": [
+                    "cee0af32-92f0-ed7e-dcc2-4ab70bf53828"
+                  ],
+                  "title": "Squidex vs Hygraph",
+                  "text": "<p>An objective price and feature comparison.</p>",
+                  "linkLabel": "Compare",
+                  "linkUrl": "https://squidex.io/comparison/hygraph"
+                },
+                {
+                  "image": [
+                    "fd37ba91-2261-58fc-53cc-5810dfbb6275"
+                  ],
+                  "title": "Squidex vs Contentful",
+                  "text": "<p>An objective price and feature comparison.</p>",
+                  "linkLabel": "Compare",
+                  "linkUrl": "https://squidex.io/comparison/contentful"
+                }
+              ]
+            },
+            {
+              "schemaId": "image-text",
+              "title": "Open Source",
+              "text": "<p>Squidex is <a href=\"https://github.com/squidex/squidex\">100% Open Source Software</a>, built by passionate developers. With a high quality code base, and a <a href=\"https://github.com/squidex/squidex\">welcoming community</a>, it is easy to extend or tweak Squidex and therefore also used by large corporations with high standards around maintainability, security and availability.</p>",
+              "image": [
+                "a3615f13-ccf7-5e8a-7752-e8df8de5d01d"
+              ],
+              "imageAlt": "Open Source",
+              "buttons": [
+                {
+                  "label": "Check out the source at Github",
+                  "url": "https://github.com/squidex/squidex",
+                  "style": "secondary"
+                }
+              ]
+            },
+            {
+              "schemaId": "post-list",
+              "title": "Latest Blog Posts",
+              "limit": 4,
+              "linkLabel": "Read All Posts"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "fedf6508-52bd-d18f-68b2-71dabadbbbfe",
+      "schema": "pages",
+      "status": "Published",
+      "data": {
+        "title": {
+          "iv": "Features"
+        },
+        "slug": {
+          "iv": "features"
+        },
+        "description": {
+          "iv": "An overview of the most compelling features that make Squidex stand out in the market."
+        },
+        "intro": {
+          "iv": "Build projects faster with the most feature-complete headless CMS out there"
+        },
+        "showCta": {
+          "iv": true
+        },
+        "sections": {
+          "iv": [
+            {
+              "schemaId": "feature-group",
+              "title": "Editorial Experience",
+              "anchor": "editorial-experience",
+              "menuLabel": "Editorial Experience",
+              "intro": "<p>Squidex is shipped with a powerful management UI based on state of the art frontend technologies to make the daily work for content editors as easy as possible.</p><p>The following features stand out:</p>",
+              "items": [
+                {
+                  "title": "Powerful Editors",
+                  "image": [
+                    "be6c088e-8eee-56f0-ec52-93ea3e203ec6"
+                  ],
+                  "text": "<p>Each content field has a type, such as a text or number. Depending on the type, Squidex provides a wide range of editors. Text fields support single line text, multiline text, rich text, markdown editors and much more. The same is true for other field types as well.</p>"
+                },
+                {
+                  "title": "Custom editors",
+                  "image": [
+                    "752fa7a8-bc7a-6328-6d2e-f704bdc0eb18"
+                  ],
+                  "text": "<p>If the builtin editors do not fulfill your needs you can integrate Squidex with a custom editor. This option is available in the self hosted version as well as in the cloud. Custom editors run in a sandbox and can never cause failures on the management UI.</p>"
+                },
+                {
+                  "title": "List fields",
+                  "image": [
+                    "6a8a1a9e-07e6-e046-474c-8df92a27ab5f"
+                  ],
+                  "text": "<p>In contrast to many competitors we have decided to use a dedicated listview per content type. This provides a lot of flexibility, because you can decide which fields you want to show in the content overview.</p>"
+                },
+                {
+                  "title": "Inline editing",
+                  "image": [
+                    "29351f76-d7ea-7966-3e0b-8b44ba28aaae"
+                  ],
+                  "text": "<p>Content fields can be marked as inline editable. If a content type has many records that need to be updated very frequently, this can be done in the content overview. There is no need to navigate to each content idem and do the update there, which is a big time saver.</p>"
+                }
+              ]
+            },
+            {
+              "schemaId": "feature-group",
+              "title": "Assets",
+              "anchor": "assets",
+              "menuLabel": "Assets",
+              "intro": "<p>Squidex provides a powerful asset management solution.</p><p>This includes the following features:</p>",
+              "items": [
+                {
+                  "title": "Folder structure",
+                  "image": [
+                    "20df5add-b2c5-2218-53f1-3ea2b1c2d531"
+                  ],
+                  "text": "<p>Assets can be managed in folders to organize them in the way the content editors are already used when working with traditional file systems.</p>"
+                },
+                {
+                  "title": "Automatically tagging",
+                  "image": [
+                    "296ba6ea-378c-b95f-d16b-6fe6f43fd3a3"
+                  ],
+                  "text": "<p>When an asset gets uploaded it will be annotated with tags automatically to organize them on an additional dimension and to find all assets with common tags across all your folders.</p>"
+                },
+                {
+                  "title": "Metadata",
+                  "image": [
+                    "a78bfcb7-1dfe-d9b6-8666-7e2049680648"
+                  ],
+                  "text": "<p>Squidex has a powerful metadata system that supports all major image, audio and video formats and extracts the metadata from the files to make them available for your content editors. Metadata can also be changed and used in filters, for example to get all videos with a certain length.</p>"
+                },
+                {
+                  "title": "Protected assets",
+                  "image": [
+                    "d152a699-3df6-3232-204e-45af1d7f6cf0"
+                  ],
+                  "text": "<p>Assets are usually identified by a randomly generated identifier and you need this identifier to find and download the assets. If an additional level of security is needed they can also be marked as protected. Only authorized users with the right permissions can download the asset then.</p>"
+                },
+                {
+                  "title": "Storage systems",
+                  "image": [
+                    "c7b419cf-bbc2-7916-0c1e-514ecc081736"
+                  ],
+                  "text": "<p>If Squidex is hosted on custom servers several options are available where the assets should be stored. One of the following storage systems can be chosen: Amazon S3, Azure Blob Storage, Google Cloud Storage, FTP, File System or MongoDB.</p>"
+                },
+                {
+                  "title": "Versioning",
+                  "text": "<p>Assets also support versioning. Even if an asset gets replaced with a newer version of the file the previous versions are still accessible.</p>"
+                },
+                {
+                  "title": "Backups",
+                  "image": [
+                    "8348b475-502c-b3c6-0a48-acd8667ed464"
+                  ],
+                  "text": "<p>When a backup of your project is created, the asset files will be included in the backup and also restored. This also includes previous versions of your assets.</p>"
+                }
+              ]
+            },
+            {
+              "schemaId": "feature-group",
+              "title": "Localization",
+              "anchor": "localization",
+              "menuLabel": "Localization",
+              "intro": "<p>Today companies operate worldwide and many content items are provided in multiple languages, especially in Europe where a lot of different languages are spoken. Therefore Squidex was built from the start for the globalized world.</p>",
+              "items": [
+                {
+                  "title": "Language configuration",
+                  "image": [
+                    "6db5722c-e8b0-ece5-de80-0ab878022d80"
+                  ],
+                  "text": "<p>Each project supports an unlimited number of defined languages, also if you start with the free plan in the Squidex cloud.</p>"
+                },
+                {
+                  "title": "Localized fields",
+                  "image": [
+                    "1d9c005d-d802-d4b2-7b7b-dcefc21a93f9"
+                  ],
+                  "text": "<p>It is a decision per field if you want to support localization. Very often you have mixed content. If you manage products in Squidex you often want to have a common URL and name across all languages but a localized description.</p>"
+                },
+                {
+                  "title": "Optional languages",
+                  "image": [
+                    "956863e4-450d-3cb2-4f5b-3fa074cbd42e"
+                  ],
+                  "text": "<p>Content fields can be marked as required. Then a content editor needs to enter a value for this field before the content item can be saved. This can be a problem when a new market is about to be entered and not all texts are available yet. Therefore a language can also be marked as optional, which turns off the required validation for this language.</p>"
+                },
+                {
+                  "title": "Fallback languages",
+                  "image": [
+                    "4e797857-d4a9-382e-9a6c-2cf9e6cf4e3d"
+                  ],
+                  "text": "<p>Very often texts are not available in all languages. Therefore you can define a list of fallback languages per language. If a content value is requested in a certain language and it is not available yet, the fallback languages are used in the defined order to find a suitable alternative value.</p>"
+                }
+              ]
+            },
+            {
+              "schemaId": "feature-group",
+              "title": "Versioning",
+              "anchor": "versioning",
+              "menuLabel": "Versioning",
+              "intro": "<p>We built the backend on top of a principle called Event sourcing. This means that all changes in the system are recorded as a sequence of events and stored permanently and forever in the database. This means that you can always reason about who has changed something and you can also use the events to react to changes.</p><p>This principle enabled several features that would be very difficult to implement otherwise.</p>",
+              "items": [
+                {
+                  "title": "Audit log",
+                  "image": [
+                    "995ec4b4-36e3-b6b9-1cee-793af51bca49"
+                  ],
+                  "text": "<p>The sequence of events provide a reliable audit log. An audit log records all changes in the system and provides endpoints and user interfaces to read them. Very often an audit log is built as a secondary data source and not used to reason about the state of the system internally. Therefore there is no guarantee that the audit log is actually correct. With event sourcing the events are the source of truth and it is guaranteed that they are correct.</p>"
+                },
+                {
+                  "title": "Content versioning",
+                  "image": [
+                    "71e494f1-7742-a9fb-593b-9742b2426e72"
+                  ],
+                  "text": "<p>Because we store all events that have ever happened in the system we can also restore the state of a content item for any given point of time. Therefore you can load previous versions of your content and assets and compare them with the current state to understand what has been changed over time.</p>"
+                },
+                {
+                  "title": "Improved backups",
+                  "image": [
+                    "8348b475-502c-b3c6-0a48-acd8667ed464"
+                  ],
+                  "text": "<p>When we make a backup we do not add the current state to the backup file. Instead we write all events that belong to your project. This means that when you restore your backup you keep the full history of all changes and you can still keep track of all changes and move back to previous versions of a content item.</p>"
+                },
+                {
+                  "title": "Easy integrations",
+                  "image": [
+                    "e373da59-3498-890c-d618-69de245feeab"
+                  ],
+                  "text": "<p>The event system also allows us to react to the changes. This is used in our integration system which enabled it to handle the most important events that happen inside the system.</p>"
+                }
+              ]
+            },
+            {
+              "schemaId": "feature-group",
+              "title": "Integrations",
+              "anchor": "integrations",
+              "menuLabel": "Integrations",
+              "intro": "<p>Our rule system enables it to react to changes and to push your data to other systems. This can be used to synchronize your data with other software and to automatic your workflows.</p>",
+              "items": [
+                {
+                  "title": "Exactly defined triggers",
+                  "image": [
+                    "b21112fb-5342-5b05-355a-1af0e2e962ab"
+                  ],
+                  "text": "<p>To define when something should happen you can create a trigger. For example you can create a rule that is triggered whenever a content item or an asset is changed. But very often you are only interested in very specific events, for example when a blog post is published. Therefore you can use javascript expressions to define when exactly something should happen.</p>"
+                },
+                {
+                  "title": "Powerful actions",
+                  "image": [
+                    "22686bac-f16b-2f2f-39ab-ec7e05a33353"
+                  ],
+                  "text": "<p>Actions define what should happen when a rule is triggered. We support a wide range of actions. For example you can create slack notifications, publish tweets or synchronize your data with Algolia full text indices.</p>"
+                },
+                {
+                  "title": "Tooling",
+                  "image": [
+                    "95c61c54-bda1-1503-69f3-fc7a1a2953e0"
+                  ],
+                  "text": "<p>We also provide a command line interface (CLI) to automate tasks. It can be used to export import your content to CSV or to keep several projects in sync. The CLI can also be used by a system administrator to configure automatic daily backups.</p>"
+                }
+              ]
+            },
+            {
+              "schemaId": "feature-group",
+              "title": "Filters and Search",
+              "anchor": "filters-and-search",
+              "menuLabel": "Filters and Search",
+              "intro": "<p>Data that just sits in Squidex is not useful. Therefore we have built an advanced filtering and query system to provide you the data you actually need and not more:</p>",
+              "items": [
+                {
+                  "title": "GraphQL",
+                  "image": [
+                    "d97c48ab-e195-50cb-90c2-fa57af2086db"
+                  ],
+                  "text": "<p>Use GraphQL to get API responses that are tailored to your requirements and do not include any extra information or content fields you do not need. You can also resolve other content items or assets that are linked to your content item get them with a single API call.</p>"
+                },
+                {
+                  "title": "Filtering and sorting",
+                  "image": [
+                    "e379934f-0ff4-12c2-387e-7740923f68ca"
+                  ],
+                  "text": "<p>We provide an outstanding filtering and sorting system with two alternative syntaxes based on OData or JSON. Filtering is possible on almost all content fields and meta fields and a wide range of comparison operators are supported. Furthermore complex filters with AND, OR and NOT operators can be used. You can also use sorting on one or multiple content fields and use pagination.</p>"
+                },
+                {
+                  "title": "Full text search",
+                  "text": "<p>All content items are indexed by a full text system. Stopwords are automatically excluded based on the language of the content. The system also supports approximate matching to search words that match approximately and not exactly, for example when your content and search text has spelling errors.</p>"
+                }
+              ]
+            },
+            {
+              "schemaId": "feature-group",
+              "title": "Publishing Workflows",
+              "anchor": "workflows",
+              "menuLabel": "Publishing Workflows",
+              "intro": "<p>We know that large organizations have complicated workflows to ensure that only high quality content goes out to the public and clients. Therefore we have built an advanced system to support your editorial workflows.</p>",
+              "items": [
+                {
+                  "title": "Workflow Definitions",
+                  "image": [
+                    "853887b4-7430-69d1-f218-ce016b6570eb"
+                  ],
+                  "text": "<p>A workflow is defined by number of stages. Each content item can be in exactly one of these stages. The Published stage is mandatory and means that the content is accessible for your mobile apps, websites or other services. But you can define as many stages as you want and also the transitions between them.</p><p>A content item can only be moved from one stage to another stage when there is a transition between stages. These transitions can also be restricted to user groups and updates can be prevented depending on the stage.</p>"
+                }
+              ]
+            },
+            {
+              "schemaId": "feature-group",
+              "title": "Clustering",
+              "anchor": "clustering",
+              "menuLabel": "Clustering",
+              "intro": "<p>The backend is built on a distributed actor system from Microsoft called Orleans. This system was built to support the high performance needs of modern multiplayer computer games such as Halo.</p><p>By leveraging Microsoft Orleans we can offer a few advantages:</p>",
+              "items": [
+                {
+                  "title": "Automatic clustering",
+                  "image": [
+                    "547d4228-31c3-24b7-0742-b55f34f490b1"
+                  ],
+                  "text": "<p>Orleans was built for clusters with several thousands of servers. The load is distributed automatically between your cluster members based on the CPU and memory usage of your servers.</p>"
+                },
+                {
+                  "title": "Easy deployment",
+                  "text": "<p>Background jobs are also distributed automatically in the cluster. Therefore there is no need to setup a dedicated machine for the background jobs. When a cluster member goes down the background tasks are automatically transferred to other members.</p>"
+                },
+                {
+                  "title": "High performance",
+                  "image": [
+                    "bfb06c79-0930-ec98-07bb-b01e2ff24567"
+                  ],
+                  "text": "<p>A lot of data is handled in memory and distributed and shared within the cluster. Therefore most operations only require less than 5 calls to the database, very often even less. This keeps the load on the database servers low and guarantees best performance.</p>"
+                },
+                {
+                  "title": "No caching needed",
+                  "text": "<p>Due to the nature of Orleans there is no caching needed and you do not have to deploy a dedicated cache server such as Redis or memcache.</p>"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "d339c5ef-154d-4c1d-20e2-6e7b8743977f",
+      "schema": "pages",
+      "status": "Published",
+      "data": {
+        "title": {
+          "iv": "Integrations"
+        },
+        "slug": {
+          "iv": "integrations"
+        },
+        "description": {
+          "iv": "How to integrate Squidex with other systems in your techstack."
+        },
+        "intro": {
+          "iv": "See how Squidex can be integrated into your software architecture"
+        },
+        "showCta": {
+          "iv": true
+        },
+        "sections": {
+          "iv": [
+            {
+              "schemaId": "feature-group",
+              "title": "Client Libraries",
+              "anchor": "sdks",
+              "menuLabel": "Client Libraries",
+              "intro": "<p>Squidex can be integrated from any programming language due to the easy to use HTTP endpoints and GraphQL. But we provide SDKs for the most common programming language to make your work easier. All clients are generated from the OpenAPI specification, which ensures that the specification is up to date and can be used to generate SDKs for other programming languages as well.</p>",
+              "items": [
+                {
+                  "title": ".NET",
+                  "image": [
+                    "fa6b0ef8-464d-a8e9-06ff-b591dbeff723"
+                  ],
+                  "text": "<p>Available for .NET Standard and especially designed for .NET Core. Support for Dependency Injection and Http Client Factory.</p><p><a href=\"https://docs.squidex.io/02-documentation/software-development-kits/.net-standard\">Documentation</a></p>"
+                },
+                {
+                  "title": "Typescript",
+                  "image": [
+                    "a278e98b-0584-71bc-f1b2-a4b9f202fa7a"
+                  ],
+                  "text": "<p>Provides access to the Squidex API from JavaScript and TypeScript. Can be used in node and in the browser.</p><p><a href=\"https://docs.squidex.io/02-documentation/software-development-kits/typescript\">Documentation</a></p>"
+                },
+                {
+                  "title": "Java",
+                  "image": [
+                    "27254d48-713a-5cff-bd06-ab51a8f18641"
+                  ],
+                  "text": "<p>Fast and reliable SDK based on OkHttp. For server applications and Android.</p><p><a href=\"https://docs.squidex.io/id-02-documentation/software-development-kits/java\">Documentation</a></p>"
+                },
+                {
+                  "title": "PHP",
+                  "image": [
+                    "1e37ace5-486f-dcc5-e77e-aafafa18b777"
+                  ],
+                  "text": "<p>Configurable and easy to use client libray with automatic authentication.</p><p><a href=\"https://docs.squidex.io/id-02-documentation/software-development-kits/php\">Documentation</a></p>"
+                },
+                {
+                  "title": "Golang",
+                  "badge": "Planned",
+                  "image": [
+                    "e8901118-1f47-0e59-5a31-e55778af036f"
+                  ],
+                  "text": "<p>Currently investigated and planned for 2025.</p>"
+                },
+                {
+                  "title": "Python",
+                  "badge": "In Progress",
+                  "image": [
+                    "19256dcd-cb39-e05f-8109-aab13639c35a"
+                  ],
+                  "text": "<p>Planned and coming soon.</p>"
+                }
+              ]
+            },
+            {
+              "schemaId": "feature-group",
+              "title": "Endpoints",
+              "anchor": "endpoints",
+              "menuLabel": "Endpoints",
+              "intro": "<p>The powerful API can be used to query and manipulate content and assets. All operations are available and therefore you can automate everything.</p>",
+              "items": [
+                {
+                  "title": "GraphQL",
+                  "image": [
+                    "d281b5c0-ee73-cf26-aeb7-009831751d78"
+                  ],
+                  "text": "<p>The powerful GraphQL endpoint enables complex queries. It includes support to query assets and contents, to create and update content items and to combine both.</p><p>Full integration with caching for enhanced performance and subscriptions for live updates.</p>"
+                },
+                {
+                  "title": "Restful HTTP API",
+                  "image": [
+                    "e4a43a55-02ea-cb6a-ced9-7a53b89debb4"
+                  ],
+                  "text": "<p>The Result HTTP API enables access to everything that can be managed in Squidex. You can create users, apps, content and schemas, rules, and settings. It also powers the Management UI to ensure that everything can be automated. Use the SDKs to built a strong connection to the API and to speed up development.</p>"
+                }
+              ]
+            },
+            {
+              "schemaId": "feature-group",
+              "title": "Search",
+              "anchor": "search",
+              "menuLabel": "Search",
+              "items": [
+                {
+                  "title": "Algolia",
+                  "image": [
+                    "bfc80676-3ead-50df-a8fe-4f11d1bb82e6"
+                  ],
+                  "text": "<p>Algolia is a search engine, provided as a software as a service solution (SaaS), operation worldwide. Squidex provides full text as well, but of course not as advanced as a specialized solution. If you need a powerful search implementation and search analytics offering, you can push your content items to Algolia.</p><p>Visit <a href=\"https://www.algolia.com/pricing/\">Website</a>.</p>"
+                },
+                {
+                  "title": "Elastic Search",
+                  "image": [
+                    "55ad9bec-2d37-ac9c-4ec4-e0433412959a"
+                  ],
+                  "text": "<p>If you want to use self hosted solution, you can use the integration to Elastic Search. Squidex will synchronize content items, whenever you publish, delete or update content.</p><p>Visit <a href=\"https://www.elastic.co/pricing\">Website</a> or <a href=\"https://www.elastic.co/guide/en/elastic-stack-get-started/current/get-started-elastic-stack.html\">Documentation</a>.</p>"
+                },
+                {
+                  "title": "Open Search",
+                  "image": [
+                    "2d417b5f-dcd3-1f7f-7116-3149106360f0"
+                  ],
+                  "text": "<p>Open Search is a fork of Elastic Search, mainly developed by Amazon. If you host your services on Amazon Web Services, it is the way to go. We ensure that all search engines are covered.</p><p>Visit <a href=\"https://opensearch.org/\">Website</a> or <a href=\"https://opensearch.org/docs/latest/quickstart/\">Documentation</a>.</p>"
+                },
+                {
+                  "title": "Typesense",
+                  "image": [
+                    "7923c5ae-7e48-0518-f882-037b60e758a3"
+                  ],
+                  "text": "<p>Typesense is an open source, typo tolerant search engine that is optimized for instant sub-50ms searches, while providing an intuitive developer experience.</p><p>Visit <a href=\"https://typesense.org/\">Website</a> or <a href=\"https://typesense.org/docs/guide/\">Documentation</a>.</p>"
+                }
+              ]
+            },
+            {
+              "schemaId": "feature-group",
+              "title": "System Integrations",
+              "anchor": "system-integrations",
+              "menuLabel": "System Integrations",
+              "intro": "<p>System integrations support you to publish your content to other systems to keep a copy for high availability.</p>",
+              "items": [
+                {
+                  "title": "Kafka",
+                  "image": [
+                    "2abb53bc-ae76-4c4a-065b-387d2434c68b"
+                  ],
+                  "text": "<p>Kafka is only available when you host Squidex yourself.</p><p>Kafka is developed by LinkedIn to provide a unified, high-throughput, low-latency platform for handling real-time data feeds. If you have millions per events per day, Kafka is a great solution, but we recommend more lightweight alternatives for normal use cases.</p><p>You can publish your content items to Kafka to consume them by other services.</p><p>Visit <a href=\"https://kafka.apache.org/\">Website</a> or <a href=\"https://github.com/apache/kafka\">Repository</a></p>"
+                },
+                {
+                  "title": "RabbitMQ",
+                  "image": [
+                    "ea5321c6-df97-ea18-8308-dd689031acd2"
+                  ],
+                  "text": "<p>RabbitMQ is only available when you host Squidex yourself.</p><p>With tens of thousands of users, RabbitMQ is one of the most popular open source message brokers., RabbitMQ is used worldwide at small startups and large enterprises. It is lightweight and easy to deploy on premises and in the cloud. It supports multiple messaging protocols.</p><p>You can publish your content items to RabbitMQ to consume them by other services.</p><p>Visit <a href=\"https://www.rabbitmq.com/\">Website</a></p>"
+                },
+                {
+                  "title": "Azure Queue",
+                  "image": [
+                    "a9e7a914-c6c5-0d0e-9ee7-a4dde2a57b77"
+                  ],
+                  "text": "<p>Use Azure Queue Storage to build flexible applications and separate functions for better durability across large workloads. When you design applications for scale, application components can be decoupled, so that they can scale independently. Queue storage gives you asynchronous message queueing for communication between application components, whether they are running in the cloud, on the desktop, on-premises, or on mobile devices.</p><p>Read more at the <a href=\"https://azure.microsoft.com/en-us/services/storage/queues/\">Azure Documentation</a></p>"
+                },
+                {
+                  "title": "Webhooks",
+                  "image": [
+                    "db706974-fb71-2d03-638e-d949f7e46e8b"
+                  ],
+                  "text": "<p>The idea of webhooks are simple. You just provide a HTTP endpoint and this endpoint gets called by Squidex for all change you are interested in. This gives you the flexibility to do whatever you want and to choose your favorite programming language and tech stack.</p><p>You're only limited by your imagination.</p>"
+                }
+              ]
+            },
+            {
+              "schemaId": "feature-group",
+              "title": "Social Platforms",
+              "anchor": "social-platforms",
+              "menuLabel": "Social Platforms",
+              "items": [
+                {
+                  "title": "Discourse",
+                  "image": [
+                    "778e18ce-01d5-b822-700c-60d78ee0ac03"
+                  ],
+                  "text": "<p>Automatically create a new topic or post when a content item has been published or for any other events.</p><p>Visit <a href=\"https://www.discourse.org/\">Website</a> or <a href=\"https://docs.discourse.org/\">API Documentation</a></p>"
+                },
+                {
+                  "title": "Medium",
+                  "image": [
+                    "da13af77-3005-62f4-2292-ac01ace59211"
+                  ],
+                  "text": "<p>Medium is used by the Squidex website to publish new blog posts automatically. You can also define the canonical URL, the original home of this content, if it was originally published elsewhere, so that you do not get issues with duplicate content.</p><p>Visit <a href=\"https://medium.com/\">Website</a> or <a href=\"https://developers.medium.com/\">API Documentation</a></p>"
+                },
+                {
+                  "title": "Twitter",
+                  "image": [
+                    "855dfbd3-cbad-c7db-f168-6a61b0f86817"
+                  ],
+                  "text": "<p>Tweet something in the name of a user or account when a content item is created. Define the text and use placeholders to link to your just created content.</p><p>Visit <a href=\"https://twitter.com/\">Website</a></p>"
+                }
+              ]
+            },
+            {
+              "schemaId": "feature-group",
+              "title": "Internal Workflows",
+              "anchor": "internal-workflows",
+              "menuLabel": "Internal Workflows",
+              "items": [
+                {
+                  "title": "Squidex Emails",
+                  "image": [
+                    "a9668627-d92a-937b-3156-500658d9509e"
+                  ],
+                  "text": "<p>Use our Email server to send out emails to users that might be interested when a content item or anything else in Squidex has been changed. This option is only available in the cloud, but if you host Squidex yourself you can also use a custom Email server.</p>"
+                },
+                {
+                  "title": "Slack",
+                  "image": [
+                    "0037c0f3-9cf9-b0b0-2ee6-8122b7af24c2"
+                  ],
+                  "text": "<p>If you teams is on slack you can use this integration to notify your team about important system events, for example when you are running out API calls.</p><p>Visit <a href=\"https://slack.com/\">Website</a></p>"
+                }
+              ]
+            },
+            {
+              "schemaId": "feature-group",
+              "title": "Web Development",
+              "anchor": "web-development",
+              "menuLabel": "Web Development",
+              "items": [
+                {
+                  "title": "Prerender",
+                  "image": [
+                    "af85bf0b-cbba-9760-a380-e2eec31f7ab7"
+                  ],
+                  "text": "<p>Prerender is an Open Source solution to render your javascript based website for search engine crawlers. Google is already doing that, but other search engines still do not understand Javascript. This integration helps you to automatically invalidate your cached renderings when a content has been updated.</p><p>Visit <a href=\"https://prerender.io/\">Website</a></p>"
+                },
+                {
+                  "title": "Fastly",
+                  "image": [
+                    "6f853dbf-cd73-3614-3817-abcade9863e1"
+                  ],
+                  "text": "<p>Fastly is a Content delivery network to serve your content worldwide. For each content Squidex provides surrogate keys. These keys can be used to tell fastly which content items are provided by a HTTP endpoint and fastly maintains a list of all cache entries that contain this content item. The fastly integration allows you to invalidate all these cache entries automatically.</p><p>Visit <a href=\"https://www.fastly.com/products/cdn\">Website</a> or <a href=\"https://docs.fastly.com/en/guides/getting-started-with-surrogate-keys\">Documentation</a>.</p>"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "95df8237-bb30-33bf-0d98-09339aeb2f07",
+      "schema": "pages",
+      "status": "Published",
+      "data": {
+        "title": {
+          "iv": "Pricing and Plans"
+        },
+        "slug": {
+          "iv": "pricing"
+        },
+        "description": {
+          "iv": "We offer several plans for our Cloud users and on-premise. We also provide Enterprise-grade support."
+        },
+        "intro": {
+          "iv": "All about usage and support options"
+        },
+        "showCta": {
+          "iv": true
+        },
+        "sections": {
+          "iv": [
+            {
+              "schemaId": "card-grid",
+              "title": "Hosting Options",
+              "style": "pricing",
+              "cards": [
+                {
+                  "title": "Cloud (SaaS)",
+                  "subtitle": "at € 19,00 per month",
+                  "text": "<p>Get ready within 10 minutes and use our Cloud Infrastructure, located in Frankfurt Germany.</p><ul><li>No upfront setup costs</li><li>No maintenance costs</li><li>Daily backups</li><li>Automatic feature updates</li><li>Replicated data storage</li><li>Failover cluster mode</li></ul>",
+                  "linkLabel": "See Plans",
+                  "linkUrl": "/pricing#saas"
+                },
+                {
+                  "title": "Managed Server",
+                  "badge": "Beta",
+                  "subtitle": "at € 80,00 per month",
+                  "text": "<p>Create your own Squidex instance with MongoDB and HTTPS included. Choose your data center and server size.</p><ul><li>No upfront setup costs</li><li>Easy maintenance</li><li>Automatic backups as upgrade</li><li>Flexible control over configuration</li><li>Great performance</li><li>Unlimited content items</li><li>Custom identity server (OIDC)</li></ul>",
+                  "linkLabel": "See Plans",
+                  "linkUrl": "https://squidex.io/pricing#server"
+                },
+                {
+                  "title": "Managed Cluster",
+                  "badge": "Soon",
+                  "subtitle": "at € 500,00 per month",
+                  "text": "<p>Get your Squidex instances in our kubernetes cluster.</p><ul><li>No upfront setup costs</li><li>Full control over configuration</li><li>Great control over configuration</li><li>Unlimited performance</li><li>Unlimited content items</li><li>Custom identity server (OIDC)</li></ul>",
+                  "linkLabel": "See Plans",
+                  "linkUrl": "https://squidex.io/pricing#cluster"
+                }
+              ]
+            },
+            {
+              "schemaId": "image-text",
+              "title": "Install it on your own servers?",
+              "text": "<p>Squidex is <a href=\"https://github.com/squidex/squidex\">100% Open Source Software</a>, built by passionate developers. We provide ready to use images and deployment files for docker-compose and kubernetes.</p><ul><li>Easy self-service installation for all major platforms.</li><li>Free and open source forever under MIT license.</li><li>OIDC integration for custom identity solutions.</li><li>All Features included.</li></ul>",
+              "image": [
+                "a3615f13-ccf7-5e8a-7752-e8df8de5d01d"
+              ],
+              "imageAlt": "Open Source",
+              "buttons": [
+                {
+                  "label": "Read Docs to Install Squidex",
+                  "url": "https://docs.squidex.io",
+                  "style": "secondary"
+                }
+              ]
+            },
+            {
+              "schemaId": "call-to-action",
+              "title": "Support Package",
+              "subtitle": "Available for all hosting options",
+              "text": "We provide guidance for running Squidex on your own servers and support for smooth integrations, with contracts tailored to your requirements.",
+              "buttons": [
+                {
+                  "label": "Contact Sales",
+                  "url": "mailto:hello@squidex.io",
+                  "style": "primary"
+                }
+              ]
+            },
+            {
+              "schemaId": "plan-list",
+              "title": "Squidex Cloud",
+              "anchor": "saas"
+            },
+            {
+              "schemaId": "faq-list",
+              "title": "Frequently asked questions"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "b2c06fcc-d1e3-23e6-2a65-364efbfc55dd",
+      "schema": "pages",
+      "status": "Published",
+      "data": {
+        "title": {
+          "iv": "Help & Support"
+        },
+        "slug": {
+          "iv": "help"
+        },
+        "description": {
+          "iv": "Get help with Squidex: documentation, community support, GitHub issues and enterprise support plans."
+        },
+        "intro": {
+          "iv": "The best way to get help"
+        },
+        "showCta": {
+          "iv": true
+        },
+        "sections": {
+          "iv": [
+            {
+              "schemaId": "card-grid",
+              "title": "Support Options",
+              "intro": "<p>Documentation, the community forum, samples and the source code. Pick the one that fits your question.</p>",
+              "style": "support",
+              "cards": [
+                {
+                  "image": [
+                    "cd2558e6-fda0-f320-7e54-75c6cd4998a9"
+                  ],
+                  "title": "Documentation",
+                  "text": "<p>Read our growing documentation for developers and end-users.</p>",
+                  "linkLabel": "Read Documentation",
+                  "linkUrl": "https://docs.squidex.io"
+                },
+                {
+                  "image": [
+                    "b899392c-de4f-a537-90d8-1766e4372382"
+                  ],
+                  "title": "Support Forum",
+                  "text": "<p>Join our support forum with your Google, Microsoft or Github account to get help.</p>",
+                  "linkLabel": "Ask a Question",
+                  "linkUrl": "https://support.squidex.io"
+                },
+                {
+                  "image": [
+                    "ac902804-46ca-75e2-7489-50c3281f7771"
+                  ],
+                  "title": "Samples",
+                  "text": "<p>Are you a developer? Check out the samples on Github to learn how to integrate Squidex into your frontend.</p>",
+                  "linkLabel": "Get Samples",
+                  "linkUrl": "https://github.com/squidex/squidex-samples"
+                },
+                {
+                  "image": [
+                    "172cd2b3-e12b-37f8-de94-945679afa8b6"
+                  ],
+                  "title": "Source Code",
+                  "text": "<p>Squidex is Open Source, so you can check out the source code to understand what is going on behind the scenes.</p>",
+                  "linkLabel": "Browse the code",
+                  "linkUrl": "https://github.com/squidex/squidex"
+                }
+              ]
+            },
+            {
+              "schemaId": "call-to-action",
+              "title": "More Questions?",
+              "text": "If you are a new cloud user and not sure whether Squidex is the right product for you, you can also schedule a call to get your questions answered.",
+              "buttons": [
+                {
+                  "label": "Schedule a call",
+                  "url": "https://squidex.io/help",
+                  "style": "primary"
+                }
+              ]
+            },
+            {
+              "schemaId": "rich-text",
+              "text": "<h2>Not what you are looking for?</h2><p>Just contact us directly and write an email to <a href=\"mailto:hello@squidex.io\">hello@squidex.io</a></p>"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,95 @@
+{
+  "$schema": "./../__json/schema.json",
+  "name": "pages",
+  "isSingleton": false,
+  "schemaType": "Default",
+  "schema": {
+    "properties": {
+      "label": "Pages"
+    },
+    "isPublished": true,
+    "fieldsInLists": [
+      "data.title",
+      "data.slug",
+      "status"
+    ],
+    "fieldsInReferences": [
+      "data.title"
+    ],
+    "fields": [
+      {
+        "name": "title",
+        "properties": {
+          "label": "Title",
+          "isRequired": true,
+          "fieldType": "String",
+          "editor": "Input"
+        },
+        "partitioning": "invariant"
+      },
+      {
+        "name": "slug",
+        "properties": {
+          "label": "Slug",
+          "isRequired": true,
+          "fieldType": "String",
+          "editor": "Slug",
+          "isUnique": true,
+          "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$",
+          "patternMessage": "Use lowercase letters, numbers and dashes only."
+        },
+        "partitioning": "invariant"
+      },
+      {
+        "name": "description",
+        "properties": {
+          "label": "Description",
+          "hints": "For search engines.",
+          "fieldType": "String",
+          "editor": "TextArea"
+        },
+        "partitioning": "invariant"
+      },
+      {
+        "name": "intro",
+        "properties": {
+          "label": "Line in the blue banner",
+          "hints": "Leave empty for no banner.",
+          "fieldType": "String",
+          "editor": "Input"
+        },
+        "partitioning": "invariant"
+      },
+      {
+        "name": "showCta",
+        "properties": {
+          "label": "Show closing banner",
+          "fieldType": "Boolean",
+          "editor": "Toggle"
+        },
+        "partitioning": "invariant"
+      },
+      {
+        "name": "sections",
+        "properties": {
+          "label": "Sections",
+          "fieldType": "Components",
+          "calculatedDefaultValue": "EmptyArray",
+          "schemaIds": [
+            "hero",
+            "card-grid",
+            "quotes",
+            "image-text",
+            "call-to-action",
+            "rich-text",
+            "feature-group",
+            "post-list",
+            "plan-list",
+            "faq-list"
+          ]
+        },
+        "partitioning": "invariant"
+      }
+    ]
+  }
+}
